@@ -166,6 +166,7 @@ footer nav a:hover{color:var(--sand)}
     <a class="logo" href="#inicio" aria-label="Inicio"><img src="15anos/img/logo.png" alt="Fiestas y Eventos Cali"></a>
     <ul>
       <li><a href="15anos/">15 años</a></li>
+      <li><a href="bodas/">Bodas</a></li>
       <li><a href="#celebraciones">Celebraciones</a></li>
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="#sedes">Sedes</a></li>
@@ -272,7 +273,7 @@ footer nav a:hover{color:var(--sand)}
 <footer>
   <div class="wrap">
     <img src="15anos/img/logo.png" alt="Fiestas y Eventos Cali">
-    <nav aria-label="Pie de página"><a href="15anos/">15 años</a><a href="#celebraciones">Celebraciones</a><a href="#servicios">Servicios</a><a href="#sedes">Sedes</a><a href="#contacto">Contacto</a></nav>
+    <nav aria-label="Pie de página"><a href="15anos/">15 años</a><a href="bodas/">Bodas</a><a href="#celebraciones">Celebraciones</a><a href="#servicios">Servicios</a><a href="#sedes">Sedes</a><a href="#contacto">Contacto</a></nav>
     <span>Fiestas y Eventos Cali · Cali, Colombia</span>
   </div>
 </footer>
@@ -285,9 +286,9 @@ const wa=t=>'https://wa.me/573023035472?text='+encodeURIComponent('Hola, quiero 
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Celebraciones
-const C=[['Bodas','bodas'],['Cumpleaños','cumpleaños'],['Eventos empresariales','eventos empresariales'],['Grados','grados'],['Primeras comuniones','primeras comuniones'],['Aniversarios','aniversarios'],['Fiestas temáticas','fiestas temáticas']];
-$('#list').innerHTML=C.map(c=>`<a href="${wa(c[1])}"><b>${esc(c[0])}</b><span>Cotizar →</span></a>`).join('');
-$('#chips').innerHTML=`<a class="hot" href="15anos/">15 años · portafolio</a>`+C.map(c=>`<a href="${wa(c[1])}">${esc(c[0])}</a>`).join('');
+const C=[['Bodas','bodas','bodas/'],['Cumpleaños','cumpleaños'],['Eventos empresariales','eventos empresariales'],['Grados','grados'],['Primeras comuniones','primeras comuniones'],['Aniversarios','aniversarios'],['Fiestas temáticas','fiestas temáticas']];
+$('#list').innerHTML=C.map(c=>`<a href="${c[2]||wa(c[1])}"><b>${esc(c[0])}</b><span>${c[2]?'Ver portafolio →':'Cotizar →'}</span></a>`).join('');
+$('#chips').innerHTML=`<a class="hot" href="15anos/">15 años · portafolio</a>`+C.map(c=>`<a ${c[2]?'class="hot" ':''}href="${c[2]||wa(c[1])}">${esc(c[0])}${c[2]?' · portafolio':''}</a>`).join('');
 
 // Servicios
 const T=[

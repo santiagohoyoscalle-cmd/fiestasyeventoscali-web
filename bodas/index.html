@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bodas · Fiestas y Eventos Cali</title>
+<meta name="description" content="Paquetes de bodas Básico y Luxury en Cali: casa campestre con cielo estrellado, decoración, banquete, música y servicio en un solo lugar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion · boda, tierna y elegante, mucho aire
+   IDEA   la papelería fina de una boda: tarjetería marfil, tinta sepia, filete dorado
+   PICTURE fotos reales de parejas y montajes, grandes, con recortes limpios
+   COLOUR marfil #FAF6EF, champaña #F1E8DA, tinta #2B2520, oro #8F6F3E (texto) y #C4A574 (filetes)
+   TYPE   Bodoni Moda (títulos) + Jost (texto)
+   LAYOUT título arriba y foto a sangre; capítulos Básico y Luxury con texto + fotos; comparación; adicionales; en móvil una columna */
+:root{--bg:#FAF6EF;--bg2:#F1E8DA;--paper:#FFFDF8;--ink:#2B2520;--body:#5E544B;--muted:#8A7D70;--gold:#8F6F3E;--gold2:#C4A574;--line:rgba(143,111,62,.28)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;color-scheme:light}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.6 'Jost',system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(80px,10vw,140px) 0}
+.kick{font:500 12.5px 'Jost';letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+h2{font:400 clamp(40px,5.6vw,72px)/1.03 'Bodoni Moda',Georgia,serif;letter-spacing:-.02em;margin:14px 0 18px;text-wrap:balance}
+h2 em,h1 em{color:var(--gold)}
+h3{font:400 clamp(28px,2.8vw,36px)/1.1 'Bodoni Moda',serif}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--body);max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:8px;font:500 14px 'Jost';letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink);color:var(--ink);transition:background .3s,color .3s}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:var(--bg)}
+.btn.f{background:var(--ink);color:var(--bg)}
+.btn.f:hover,.btn.f:focus-visible{background:var(--gold);border-color:var(--gold)}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px}
+.nav .logo img{height:50px;width:auto}
+.nav ul{display:flex;gap:4px 26px;list-style:none}
+.nav ul a{font:400 14px 'Jost';letter-spacing:.1em;text-transform:uppercase;padding:10px 0;display:inline-block;transition:color .3s}
+.nav ul a:hover,.nav ul a:focus-visible{color:var(--gold)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:13px}
+
+/* PORTADA */
+.hero{padding-top:clamp(48px,7vw,90px)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:end}
+.hero h1{font:400 clamp(60px,10vw,140px)/.92 'Bodoni Moda',Georgia,serif;letter-spacing:-.035em;margin-top:14px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .big{position:relative;height:clamp(380px,62vw,720px);overflow:hidden;margin-top:clamp(40px,6vw,70px)}
+.hero .big img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;object-position:50% 40%}
+.both{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.both div{padding:26px 18px 26px 0}
+.both div+div{padding-left:22px;border-left:1px solid var(--line)}
+.both b{display:block;font:400 22px/1.2 'Bodoni Moda',serif}
+.both span{font-size:14.5px;color:var(--muted)}
+
+/* CAPÍTULOS */
+.chap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:end}
+.chap .name{font:400 clamp(70px,12vw,170px)/.85 'Bodoni Moda',serif;letter-spacing:-.04em}
+.blk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start;padding:clamp(56px,7vw,96px) 0;border-top:1px solid var(--line)}
+.blk.r{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.blk.r .txt{order:2}
+.txt .st{position:sticky;top:100px}
+.num{font:400 20px 'Bodoni Moda',serif;color:var(--gold);margin-right:8px}
+.lst{list-style:none;margin-top:22px;border-top:1px solid var(--line)}
+.lst li{padding:13px 0;border-bottom:1px solid var(--line);font-size:18px;line-height:1.38;color:var(--ink)}
+.lst li small{display:block;font-size:15px;color:var(--muted);margin-top:3px}
+.lst li.op{color:var(--body)}
+.lst li .tg{display:inline-block;margin-left:8px;font:500 10.5px 'Jost';letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);padding:3px 7px;vertical-align:2px}
+.mos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(100px,11vw,150px);gap:12px}
+.mos figure{position:relative;overflow:hidden;background:var(--bg2)}
+.mos img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.mos figure:hover img{transform:scale(1.04)}
+.mos figcaption,.seal figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 16px 14px;background:linear-gradient(to top,rgba(25,20,16,.78),rgba(25,20,16,0));font:500 12px 'Jost';letter-spacing:.18em;text-transform:uppercase;color:#fff}
+.s6x3{grid-column:span 6;grid-row:span 3}.s6x2{grid-column:span 6;grid-row:span 2}.s4x3{grid-column:span 4;grid-row:span 3}.s2x3{grid-column:span 2;grid-row:span 3}
+.s3x3{grid-column:span 3;grid-row:span 3}.s3x2{grid-column:span 3;grid-row:span 2}.s4x4{grid-column:span 4;grid-row:span 4}.s2x2{grid-column:span 2;grid-row:span 2}
+
+/* LUXURY */
+.lux{background:var(--bg2)}
+.seal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:44px}
+.seal figure{position:relative;overflow:hidden;background:#E6DAC6}
+.seal img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.seal figure:hover img{transform:scale(1.04)}
+.seal figcaption b{display:block;font:400 clamp(20px,2.2vw,28px)/1.15 'Bodoni Moda',serif;letter-spacing:0;text-transform:none;margin-top:4px}
+.l1{grid-column:span 7;aspect-ratio:7/6}.l2{grid-column:span 5;aspect-ratio:5/6}.l3{grid-column:span 5;aspect-ratio:5/5}.l4{grid-column:span 7;aspect-ratio:7/5}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:50px}
+.gh{display:flex;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--gold2);margin-top:34px}
+.gh:first-child{margin-top:0}
+.gh em{font:400 22px 'Bodoni Moda',serif;color:var(--gold);font-style:normal}
+.gh span{font:500 12.5px 'Jost';letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.cols3 .lst{border-top:0;margin-top:0}
+.cols3 .lst li{font-size:17px}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:60px;padding:0 max(5vw,18px)}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:0 0 clamp(240px,30vw,380px);aspect-ratio:4/5;scroll-snap-align:start;overflow:hidden}
+.rail img{width:100%;height:100%;object-fit:cover}
+.ctl{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.ctl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:18px;cursor:pointer;transition:border-color .3s,color .3s}
+.ctl button:hover,.ctl button:focus-visible{border-color:var(--gold);color:var(--gold)}
+
+/* COMPARACIÓN */
+.tw{overflow-x:auto;margin-top:44px}
+.cmp{width:100%;border-collapse:collapse}
+.cmp th{text-align:left;font:500 12.5px 'Jost';letter-spacing:.24em;text-transform:uppercase;color:var(--muted);padding:0 16px 16px 0;vertical-align:bottom}
+.cmp th b{display:block;font:italic 400 clamp(26px,3vw,38px)/1 'Bodoni Moda',serif;letter-spacing:0;text-transform:none;color:var(--ink);margin-top:6px}
+.cmp th.lx b{color:var(--gold)}
+.cmp td{padding:15px 16px 15px 0;border-top:1px solid var(--line);vertical-align:top;font-size:16.5px;line-height:1.4}
+.cmp td.k{font:500 12px 'Jost';letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding-top:18px;width:18%}
+.cmp td.b{color:var(--body);width:40%}
+.cmp td.l{color:var(--ink)}
+.cmp td.l.up{font-family:'Bodoni Moda',serif;font-size:18px}
+.cmp td.l.up::before{content:"";display:inline-block;width:6px;height:6px;background:var(--gold);transform:rotate(45deg);margin-right:10px;vertical-align:3px}
+.cmp td.no{color:#B0A496}
+.cmp tr.sec td{border-top:1px solid var(--gold2);padding-top:26px;font:italic 400 24px 'Bodoni Moda',serif;color:var(--gold)}
+.legend{margin-top:16px;font-size:14.5px;color:var(--muted)}
+
+/* ADICIONALES */
+.adds{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);margin-top:44px;align-items:start}
+.adds .ph{aspect-ratio:4/5;overflow:hidden}
+.adds .ph img{width:100%;height:100%;object-fit:cover}
+.adds .cap{margin-top:12px;font-size:14.5px;color:var(--muted)}
+.alist{border-top:1px solid var(--line)}
+.alist div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.alist b{font:400 22px/1.2 'Bodoni Moda',serif}
+.alist span{font-size:15.5px;color:var(--body)}
+
+/* CONTACTO */
+.cta{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:end}
+.ase{border-top:1px solid var(--line)}
+.ase a{display:flex;flex-direction:column;gap:2px;padding:18px 0;border-bottom:1px solid var(--line)}
+.ase .who{color:var(--muted);font-size:15.5px}
+.ase .tel{font:400 clamp(22px,2.4vw,30px) 'Jost';letter-spacing:.06em;color:var(--gold);transition:color .3s}
+.ase a:hover .tel,.ase a:focus-visible .tel{color:var(--ink)}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);box-shadow:0 8px 24px rgba(43,37,32,.3);transition:transform .3s,background .3s}
+.float-wa:hover,.float-wa:focus-visible{transform:scale(1.06);background:var(--gold)}
+.float-wa svg{width:27px;height:27px}
+footer{padding:44px 0 56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+footer img{height:56px;width:auto}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer nav a:hover{color:var(--gold)}
+
+/* MOVIMIENTO */
+.js .rv{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+.js .rv img{scale:1.12;transition:scale 1.8s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{clip-path:inset(0)}
+.js .rv.in img{scale:1}
+.js .up{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1.1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*100ms)}
+.js .up.in{opacity:1;transform:none}
+.js #h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.js #h1 .w>span{display:inline-block;transform:translateY(110%);transition:transform 1.2s cubic-bezier(.2,.8,.2,1);transition-delay:calc(150ms + var(--i)*90ms)}
+.js #h1.in .w>span{transform:none}
+
+@media (max-width:980px){
+ .nav ul{display:none}
+ .hero .top,.chap,.cta,.adds{grid-template-columns:1fr}
+ .blk,.blk.r{grid-template-columns:1fr}.blk.r .txt{order:0}.txt .st{position:static}
+ .cols3{grid-template-columns:1fr}
+ .both{grid-template-columns:1fr 1fr}.both div:nth-child(3){padding-left:0;border-left:0}.both div:nth-child(n+3){border-top:1px solid var(--line)}
+ .l1,.l2,.l3,.l4{grid-column:span 12;aspect-ratio:4/3}
+}
+@media (max-width:600px){
+ .nav .logo img{height:42px}
+ .mos{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:140px}
+ .mos>*{grid-column:span 2!important;grid-row:span 2!important}
+ .alist div{grid-template-columns:1fr;gap:4px}
+ .cmp thead{display:none}
+ .cmp tr{display:grid;grid-template-columns:1fr;padding:12px 0;border-top:1px solid var(--line)}
+ .cmp td{border:0;padding:3px 0;width:auto!important}
+ .cmp tr:not(.sec) td:not(.k)::before{content:attr(data-l) " · ";font:500 12px 'Jost';letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+ .cmp tr:not(.sec) td.l.up::before{content:attr(data-l) " · ";display:inline;width:auto;height:auto;background:none;transform:none;margin:0;vertical-align:baseline}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{transition:none!important;animation:none!important}
+ .js .rv{clip-path:none}.js .rv img{scale:1}.js .up{opacity:1;transform:none}.js #h1 .w>span{transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="../" aria-label="Inicio"><img src="img/logo.png" alt="Fiestas y Eventos Cali"></a>
+    <ul>
+      <li><a href="../">Inicio</a></li>
+      <li><a href="#basico">Básico</a></li>
+      <li><a href="#luxury">Luxury</a></li>
+      <li><a href="#comparar">Comparar</a></li>
+      <li><a href="#adicionales">Adicionales</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn f" href="https://wa.me/573023035472?text=Hola%2C%20quiero%20cotizar%20mi%20boda">Cotizar</a>
+  </div>
+</header>
+
+<main>
+<!-- PORTADA -->
+<section class="hero">
+  <div class="wrap top">
+    <div>
+      <span class="kick">Portafolio de bodas</span>
+      <h1 id="h1">Su boda, <em>como la soñaron</em></h1>
+    </div>
+    <div>
+      <p class="lead up" style="--d:4">Celebren su amor en una casa campestre bajo un cielo estrellado: decoración, banquete, música y servicio en un solo lugar.</p>
+      <div class="btns up" style="--d:5"><a class="btn f" href="#basico">Paquete Básico</a><a class="btn" href="#luxury">Paquete Luxury</a></div>
+    </div>
+  </div>
+  <div class="big rv"><img data-par src="img/portada.jpg" alt="Pareja de novios abrazados bajo luces cálidas"></div>
+  <div class="wrap">
+    <div class="both">
+      <div class="up"><span>Ambos paquetes</span><b>Casa campestre con cielo estrellado</b></div>
+      <div class="up" style="--d:1"><span>Ambos paquetes</span><b>8 horas de celebración</b></div>
+      <div class="up" style="--d:2"><span>Ambos paquetes</span><b>2 volcanes de pólvora fría</b></div>
+      <div class="up" style="--d:3"><span>Ambos paquetes</span><b>Jefe de protocolo y/o coordinador</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- BÁSICO -->
+<section class="band" id="basico">
+  <div class="wrap">
+    <div class="chap">
+      <div><span class="kick up">Paquete</span><div class="name up">Básico</div></div>
+      <p class="lead up" style="--d:1">Todo lo esencial para una boda completa: el lugar, la ceremonia, la decoración, el banquete y la fiesta, con un mismo equipo a cargo.</p>
+    </div>
+
+    <div class="blk" style="margin-top:clamp(50px,6vw,80px)">
+      <div class="txt"><div class="st">
+        <span class="num">I.</span><span class="kick">El lugar y la decoración</span>
+        <ul class="lst">
+          <li>Casa campestre con cielo estrellado</li>
+          <li>8 horas de celebración</li>
+          <li>Servicio de portería</li>
+          <li>Decoración de ceremonia en zona verde<span class="tg">Opcional</span></li>
+          <li>Decoración principal para fotografías</li>
+          <li>Letras iluminadas<small>Iniciales de los novios y una palabra</small></li>
+          <li>Cofre y caballete decorado</li>
+          <li>2 volcanes de pólvora fría</li>
+        </ul>
+      </div></div>
+      <div class="mos">
+        <figure class="s4x4 rv"><img src="img/ceremonia_verde.jpg" alt="Ceremonia en zona verde con sillas doradas y arco de flores" style="object-position:50% 60%"><figcaption>Ceremonia en zona verde</figcaption></figure>
+        <figure class="s2x4 rv" style="grid-column:span 2;grid-row:span 4"><img src="img/volcanes.jpg" alt="Primer baile entre volcanes de pólvora fría" style="object-position:50% 40%"><figcaption>Volcanes</figcaption></figure>
+        <figure class="s6x3 rv"><img src="img/letras_amor.jpg" alt="Novios junto a letras iluminadas AMOR en el jardín" style="object-position:50% 55%"><figcaption>Letras iluminadas</figcaption></figure>
+        <figure class="s6x3 rv"><img src="img/cielo.jpg" alt="Novios besándose bajo luces como un cielo estrellado" style="object-position:60% 40%"><figcaption>Cielo estrellado</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="blk r">
+      <div class="txt"><div class="st">
+        <span class="num">II.</span><span class="kick">Montaje de mesas</span>
+        <ul class="lst">
+          <li>Sillas Tiffany doradas o plateadas</li>
+          <li>Mesas redondas vestidas<small>Plato base, servilleta de tela y centro de mesa con arreglo floral</small></li>
+          <li>Cristalería y menaje completo</li>
+        </ul>
+        <div style="margin-top:44px"><span class="num">III.</span><span class="kick">Banquete</span></div>
+        <ul class="lst">
+          <li>Menú con dos carnes<small>Pollo y cerdo, ensalada y arroz a elección</small></li>
+          <li>Mesa de pasabocas<small>Uno por persona</small></li>
+          <li>Torta sin pastillaje<small>Vainilla, naranja o envinada</small></li>
+          <li>Bebidas durante todo el evento<small>Gaseosa, agua y hielo</small></li>
+          <li>Brindis con vino espumoso</li>
+        </ul>
+      </div></div>
+      <div class="mos">
+        <figure class="s3x3 rv" style="grid-row:span 4"><img src="img/mesa.jpg" alt="Mesa redonda vestida con arreglo floral y letras LOVE" style="object-position:50% 55%"><figcaption>Mesas vestidas</figcaption></figure>
+        <figure class="s3x3 rv" style="grid-row:span 4"><img src="img/ramo.jpg" alt="Ramo de rosas blancas de la novia"></figure>
+        <figure class="s6x3 rv"><img src="img/brindis.jpg" alt="Novios brindando" style="object-position:50% 35%"><figcaption>Brindis con vino espumoso</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="blk">
+      <div class="txt"><div class="st">
+        <span class="num">IV.</span><span class="kick">Música y servicio</span>
+        <ul class="lst">
+          <li>Sonido profesional, micrófono, iluminación y DJ discomano</li>
+          <li>Jefe de protocolo y/o coordinador</li>
+          <li>Meseros</li>
+          <li>Show de pareja de salsa</li>
+          <li>Hora loca<small>Animación para todos los invitados. No incluye accesorios</small></li>
+        </ul>
+      </div></div>
+      <div class="mos">
+        <figure class="s6x3 rv"><img src="img/salsa.jpg" alt="Pareja de salsa bailando en la boda" style="object-position:50% 40%"><figcaption>Show de pareja de salsa</figcaption></figure>
+        <figure class="s3x3 rv"><img src="img/horaloca.jpg" alt="Invitados bailando en la hora loca" style="object-position:50% 50%"><figcaption>Hora loca</figcaption></figure>
+        <figure class="s3x3 rv"><img src="img/selfie.jpg" alt="Invitados tomándose una selfie en la fiesta" style="object-position:50% 35%"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LUXURY -->
+<section class="band lux" id="luxury">
+  <div class="wrap">
+    <div class="chap">
+      <div><span class="kick up">Paquete</span><div class="name up">Luxury</div></div>
+      <p class="lead up" style="--d:1">Nuestra experiencia más completa: arco de flores naturales, letras LED, pista de cristal, pantalla LED, mesas espejo, sillas golden, torta real de 3 pisos y DJ en vivo.</p>
+    </div>
+
+    <div class="seal">
+      <figure class="l1 rv"><img src="img/arco_flores.jpg" alt="Novios besándose bajo un arco de flores naturales" style="object-position:50% 40%"><figcaption>Decoración<b>Arco de flores naturales</b></figcaption></figure>
+      <figure class="l2 rv"><img src="img/letras_vm.jpg" alt="Novios junto a letras LED con sus iniciales y la torta" style="object-position:50% 50%"><figcaption>Letras LED<b>Sus iniciales en luces</b></figcaption></figure>
+      <figure class="l3 rv"><img src="img/neon_torta.jpg" alt="Mesa con torta, postres y letrero de neón Nuestra Boda" style="object-position:50% 50%"><figcaption>Banquete<b>Torta real y postres</b></figcaption></figure>
+      <figure class="l4 rv"><img src="img/postres.jpg" alt="Mesa de postres variados con los novios al fondo" style="object-position:50% 55%"><figcaption>Postres variados<b>Shots, fresas, cupcakes y brownies</b></figcaption></figure>
+    </div>
+
+    <div style="margin-top:clamp(70px,9vw,120px)"><span class="kick up">Paquete Luxury</span><h2 class="up">Lo que <em>incluye</em></h2></div>
+    <div class="cols3">
+      <div>
+        <div class="gh"><em>I.</em><span>El lugar</span></div>
+        <ul class="lst"><li>Casa campestre con cielo estrellado</li><li>8 horas de celebración</li><li>Servicio de portería</li></ul>
+        <div class="gh"><em>II.</em><span>Decoración</span></div>
+        <ul class="lst">
+          <li>Decoración principal para fotografías<small>Con arco de flores naturales</small></li>
+          <li>Letras LED iluminadas<small>Iniciales de los novios y una palabra</small></li>
+          <li>Cofre y caballete decorado</li>
+          <li>2 volcanes de pólvora fría</li>
+          <li>Pista de cristal con luces y flores</li>
+          <li>Pantalla LED 3 × 2 m</li>
+        </ul>
+      </div>
+      <div>
+        <div class="gh"><em>III.</em><span>Montaje de mesas</span></div>
+        <ul class="lst">
+          <li>Mesas espejo con montaje<small>Plato base, servilleta de tela y centro de mesa con arreglo floral grande</small></li>
+          <li>Sillas golden</li>
+          <li>Cristalería rococó y menaje dorado completo</li>
+        </ul>
+        <div class="gh"><em>IV.</em><span>Banquete</span></div>
+        <ul class="lst">
+          <li>Menú con dos carnes<small>Pollo y res, ensalada y arroz a elección</small></li>
+          <li>Mesa de pasabocas<small>Uno por persona</small></li>
+          <li>Postres variados<small>Shots, fresas chocolatadas, mini cupcakes y mini brownies</small></li>
+          <li>Torta real decorada de 3 pisos<small>Vainilla, naranja o envinada</small></li>
+          <li>Bebidas durante todo el evento<small>Gaseosa, agua y hielo</small></li>
+          <li>Brindis con vino espumoso</li>
+        </ul>
+      </div>
+      <div>
+        <div class="gh"><em>V.</em><span>Música y servicio</span></div>
+        <ul class="lst">
+          <li>Sonido profesional, micrófono, iluminación y DJ en vivo profesional</li>
+          <li>Jefe de protocolo y/o coordinador</li>
+          <li>Meseros</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Momentos">
+    <figure><img src="img/velo.jpg" alt="Velo de la novia al viento en el jardín" style="object-position:40% 50%"></figure>
+    <figure><img src="img/beso_jardin.jpg" alt="Beso de los novios en el jardín" style="object-position:45% 40%"></figure>
+    <figure><img src="img/primer_baile.jpg" alt="Primer baile con volcanes" style="object-position:55% 50%"></figure>
+    <figure><img src="img/anillos.jpg" alt="Novios mostrando sus anillos" style="object-position:50% 40%"></figure>
+    <figure><img src="img/letras_df.jpg" alt="Novios junto a letras LED con sus iniciales" style="object-position:40% 50%"></figure>
+    <figure><img src="img/abrazo.jpg" alt="Novios abrazados con luces de fondo" style="object-position:50% 40%"></figure>
+    <figure><img src="img/entrada.jpg" alt="Entrada de los novios celebrando" style="object-position:50% 50%"></figure>
+    <figure><img src="img/escalera.jpg" alt="Novia en la escalera decorada con flores" style="object-position:55% 50%"></figure>
+  </div>
+  <div class="wrap ctl"><button type="button" id="prev" aria-label="Foto anterior">←</button><button type="button" id="next" aria-label="Foto siguiente">→</button></div>
+</section>
+
+<!-- COMPARACIÓN -->
+<section class="band" id="comparar">
+  <div class="wrap">
+    <span class="kick up">Compara</span>
+    <h2 class="up">Básico y <em>Luxury</em></h2>
+    <p class="lead up">Lo que incluye cada paquete, punto por punto. El rombo marca lo que sube de nivel en el Luxury.</p>
+    <div class="tw">
+      <table class="cmp">
+        <thead><tr><th></th><th>Paquete<b>Básico</b></th><th class="lx">Paquete<b>Luxury</b></th></tr></thead>
+        <tbody id="cmp"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ADICIONALES -->
+<section class="band" id="adicionales" style="background:var(--paper);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <span class="kick up">Personaliza tu boda</span>
+    <h2 class="up">Adicionales</h2>
+    <p class="lead up">Servicios que pueden sumar a cualquiera de los dos paquetes.</p>
+    <div class="adds">
+      <div class="up"><div class="ph rv"><img src="img/barra.jpg" alt="Barra móvil de cócteles en el jardín" style="object-position:40% 50%"></div><p class="cap">Barra coctelera</p></div>
+      <div class="alist up" style="--d:1" id="alist"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="band" id="contacto">
+  <div class="wrap cta">
+    <div>
+      <span class="kick up">Contacto</span>
+      <h2 class="up">Empecemos a planear <em>su boda</em></h2>
+      <p class="lead up">Escríbanle a una de nuestras asesoras por WhatsApp con la fecha y el número de invitados.</p>
+    </div>
+    <div class="ase up" style="--d:2">
+      <a href="https://wa.me/573023035472?text=Hola%20%C3%81ngela%2C%20quiero%20cotizar%20mi%20boda"><span class="who">Asesora · Ángela Morales García</span><span class="tel">302 303 5472</span></a>
+      <a href="https://wa.me/573184171201?text=Hola%20Stephany%2C%20quiero%20cotizar%20mi%20boda"><span class="who">Asesora · Stephany López</span><span class="tel">318 417 1201</span></a>
+      <a href="https://www.instagram.com/fiestasyeventoscali02/"><span class="who">Instagram</span><span class="tel" style="font-size:clamp(18px,1.9vw,22px)">@fiestasyeventoscali02</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<a class="float-wa" href="https://wa.me/573023035472?text=Hola%2C%20quiero%20cotizar%20mi%20boda" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.png" alt="Fiestas y Eventos Cali">
+    <nav aria-label="Pie de página"><a href="../">Inicio</a><a href="../15anos/">15 años</a><a href="#basico">Bodas Básico</a><a href="#luxury">Bodas Luxury</a><a href="#contacto">Contacto</a></nav>
+    <span>Fiestas y Eventos Cali · Cali, Colombia</span>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Comparación: [fila, Básico, Luxury, sube de nivel]
+const R=[
+ ['s','El lugar'],
+ ['Lugar','Casa campestre con cielo estrellado','Casa campestre con cielo estrellado'],
+ ['Duración','8 horas de celebración','8 horas de celebración'],
+ ['Portería','Servicio de portería','Servicio de portería'],
+ ['s','Decoración'],
+ ['Ceremonia','Decoración de ceremonia en zona verde (opcional)','—'],
+ ['Principal','Decoración principal para fotografías','Decoración principal con arco de flores naturales',1],
+ ['Letras','Letras iluminadas: iniciales de los novios y una palabra','Letras LED iluminadas: iniciales de los novios y una palabra',1],
+ ['Cofre','Cofre y caballete decorado','Cofre y caballete decorado'],
+ ['Volcanes','2 volcanes de pólvora fría','2 volcanes de pólvora fría'],
+ ['Pista','Adicional','Pista de cristal con luces y flores',1],
+ ['Pantalla','Adicional','Pantalla LED 3 × 2 m',1],
+ ['s','Montaje de mesas'],
+ ['Mesas','Redondas vestidas con plato base, servilleta de tela y arreglo floral','Mesas espejo con plato base, servilleta de tela y arreglo floral grande',1],
+ ['Sillas','Tiffany doradas o plateadas','Sillas golden',1],
+ ['Cristalería','Cristalería y menaje completo','Cristalería rococó y menaje dorado completo',1],
+ ['s','Banquete'],
+ ['Menú','Dos carnes (pollo y cerdo), ensalada y arroz','Dos carnes (pollo y res), ensalada y arroz',1],
+ ['Pasabocas','Uno por persona','Uno por persona'],
+ ['Postres','—','Shots, fresas chocolatadas, mini cupcakes y mini brownies',1],
+ ['Torta','Torta sin pastillaje','Torta real decorada de 3 pisos',1],
+ ['Bebidas','Gaseosa, agua y hielo','Gaseosa, agua y hielo'],
+ ['Brindis','Vino espumoso','Vino espumoso'],
+ ['s','Música y servicio'],
+ ['Música','Sonido profesional, micrófono, iluminación y DJ discomano','Sonido profesional, micrófono, iluminación y DJ en vivo profesional',1],
+ ['Protocolo','Jefe de protocolo y/o coordinador','Jefe de protocolo y/o coordinador'],
+ ['Meseros','Meseros','Meseros'],
+ ['Show','Show de pareja de salsa','—'],
+ ['Hora loca','Animación para todos los invitados','—'],
+];
+$('#cmp').innerHTML=R.map(r=>r[0]==='s'
+ ?`<tr class="sec"><td colspan="3">${esc(r[1])}</td></tr>`
+ :`<tr><td class="k">${esc(r[0])}</td><td class="b${r[1]==='—'?' no':''}" data-l="Básico">${esc(r[1])}</td><td class="l${r[3]?' up':''}${r[2]==='—'?' no':''}" data-l="Luxury">${esc(r[2])}</td></tr>`).join('');
+
+// Adicionales
+const A=[
+ ['Barra coctelera','Cócteles con licor y sin licor'],
+ ['Granizados','Máquina de 2 tanques con dos sabores (con y sin licor), 4 toppings (mini chicles, bombón corazón, perlas explosivas, aritos o gusanitos) y vasos de 8 oz'],
+ ['Pista de cristal','Iluminada, con decoración floral'],
+ ['Plataforma 360°',''],
+ ['Plato valluno','Empanada, marranita y aborrajado con guacamole'],
+ ['Espejo mágico','Crea un momento único y guárdalo con nuestro espejo mágico. Habilitado por 3 horas'],
+ ['Pantalla LED gigante 3 × 2 m','Para proyectar videos, fotografías y contenido visual durante el evento'],
+ ['Proyección de video en telón','Video personalizado en pantalla. Incluye proyector y telón en trípode'],
+ ['Mesa espejo',''],
+ ['Silla cristal',''],
+ ['Sillas golden',''],
+ ['DJ en vivo',''],
+ ['Invitaciones digitales','Invitaciones con confirmación de asistencia por parte de los invitados'],
+];
+$('#alist').innerHTML=A.map(a=>`<div><b>${esc(a[0])}</b><span>${esc(a[1])}</span></div>`).join('');
+
+// Galería
+const rail=$('#rail');
+const step=d=>{const f=rail.querySelector('figure');rail.scrollBy({left:d*(f.offsetWidth+14),behavior:'smooth'})};
+$('#prev').addEventListener('click',()=>step(-1));
+$('#next').addEventListener('click',()=>step(1));
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+let auto=null;
+const stopAuto=()=>{if(auto)clearInterval(auto);auto=null};
+const startAuto=()=>{if(reduce)return;stopAuto();auto=setInterval(()=>{if(rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-8)rail.scrollTo({left:0,behavior:'smooth'});else step(1)},4200)};
+['pointerenter','focusin','touchstart'].forEach(ev=>rail.addEventListener(ev,stopAuto,{passive:true}));
+['pointerleave','focusout'].forEach(ev=>rail.addEventListener(ev,startAuto));
+startAuto();
+
+// Título palabra por palabra
+const h1=$('#h1');let wi=0;
+const walk=n=>{[...n.childNodes].forEach(c=>{
+  if(c.nodeType===3){const f=document.createDocumentFragment();
+    c.textContent.split(/(\s+)/).forEach(p=>{if(!p)return;if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p));return}
+      const w=document.createElement('span');w.className='w';const s=document.createElement('span');s.textContent=p;s.style.setProperty('--i',wi++);w.appendChild(s);f.appendChild(w)});
+    c.replaceWith(f)}else if(c.nodeType===1)walk(c)})};
+walk(h1);
+requestAnimationFrame(()=>setTimeout(()=>h1.classList.add('in'),60));
+
+// Revelado
+const els=document.querySelectorAll('.rv,.up');
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+  els.forEach(el=>io.observe(el));
+}else els.forEach(el=>el.classList.add('in'));
+
+// Profundidad
+const pars=[...document.querySelectorAll('[data-par]')];let tk=false;
+const onScroll=()=>{tk=false;if(reduce)return;const h=innerHeight;pars.forEach(im=>{const r=im.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>h)return;const q=(r.top+r.height/2-h/2)/h;im.style.transform=`translateY(${(-q*7).toFixed(2)}%)`})};
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(onScroll)}},{passive:true});
+onScroll();
+}
+</script>
+</body>
+</html>
