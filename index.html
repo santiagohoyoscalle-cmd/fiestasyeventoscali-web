@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fiestas y Eventos Cali</title>
 <meta name="description" content="Organización de eventos en Cali: 15 años, bodas, cumpleaños, eventos empresariales y más. Lugar, decoración, banquete, música y fotografía en un solo lugar.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fiestas y Eventos Cali">
+<meta property="og:title" content="Fiestas y Eventos Cali">
+<meta property="og:description" content="Organizamos tu evento en Cali: 15 años, bodas y más, con lugar, decoración, banquete, música y fotografía en un solo lugar.">
+<meta property="og:url" content="https://fiestasyeventoscali.com/">
+<meta property="og:image" content="https://fiestasyeventoscali.com/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0B0908">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -79,6 +91,23 @@ h2 em{color:var(--sand)}
 .list a:hover span,.list a:focus-visible span{color:var(--sand)}
 .list-note{color:var(--muted);font-size:15.5px;margin-top:22px}
 
+/* PORTAFOLIOS */
+.pfs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:50px}
+.pf{position:relative;display:block;overflow:hidden;border-radius:4px;aspect-ratio:4/5;background:var(--card)}
+.pf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
+.pf:hover img,.pf:focus-visible img{transform:scale(1.05)}
+.pf::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,6,5,.92) 0%,rgba(8,6,5,.55) 34%,rgba(8,6,5,0) 62%)}
+.pf .tx{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:clamp(22px,3vw,40px)}
+.pf .k{font:500 12px 'Jost';letter-spacing:.22em;text-transform:uppercase;color:var(--sand)}
+.pf h3{font:400 clamp(46px,6vw,84px)/.95 'Bodoni Moda',serif;letter-spacing:-.02em;margin-top:8px}
+.pf p{color:#E3D8C7;margin-top:10px;max-width:34ch}
+.pf .go{display:inline-flex;align-items:center;gap:10px;margin-top:20px;font:500 13px 'Jost';letter-spacing:.14em;text-transform:uppercase;color:var(--cream);border-bottom:1px solid var(--sand);padding-bottom:5px}
+.pf .go i{font-style:normal;transition:transform .4s}
+.pf:hover .go i{transform:translateX(6px)}
+.pf.b{margin-top:clamp(0px,6vw,80px)}
+.more{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,70px);align-items:start;margin-top:clamp(60px,8vw,110px)}
+.more h3{font:400 clamp(30px,3.4vw,44px)/1.1 'Bodoni Moda',serif}
+.more p{color:var(--muted);margin-top:12px;max-width:36ch}
 /* TODO EN UN SOLO LUGAR */
 .head2{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .ctl{display:flex;gap:10px}
@@ -139,6 +168,7 @@ footer nav a:hover{color:var(--sand)}
 .js .hero.in img{scale:1}
 
 @media (max-width:980px){
+ .pfs,.more{grid-template-columns:1fr}.pf.b{margin-top:0}
  .nav ul{display:none}
  .celeb,.sedes,.cta{grid-template-columns:1fr}
  .steps{grid-template-columns:1fr;gap:30px}
@@ -178,7 +208,7 @@ footer nav a:hover{color:var(--sand)}
 
 <main id="inicio">
 <section class="hero" id="hero">
-  <img id="heroImg" src="15anos/img/b_casa74.jpg" alt="Casa 74 iluminada de noche con su piscina y el salón montado">
+  <img id="heroImg" src="15anos/img/b_casa74.webp" alt="Casa 74 iluminada de noche con su piscina y el salón montado">
   <div class="hin wrap">
     <h1 id="h1">Tu fiesta, <em>nuestra pasión</em></h1>
     <p class="up" style="--d:6">Organizamos tu evento en Cali con lugar, decoración, banquete, música, show y fotografía en un solo lugar.</p>
@@ -196,17 +226,22 @@ footer nav a:hover{color:var(--sand)}
 <!-- CELEBRACIONES -->
 <section class="band" id="celebraciones">
   <div class="wrap">
-    <span class="kick up">Celebraciones</span>
+    <span class="kick up">Portafolios</span>
     <h2 class="up">¿Qué vamos a <em>celebrar</em>?</h2>
-    <div class="celeb">
-      <a class="feat up" href="15anos/">
-        <div class="ph rv"><img src="15anos/img/l_flores_verde.jpg" alt="Quinceañera con vestido verde en la escalera decorada con flores"></div>
-        <div class="tx"><div><h3>15 años</h3><p>Paquetes Básico, Premium y Luxury.</p></div><span class="arrow">Ver portafolio</span></div>
+    <p class="lead up">Conoce todo lo que incluye cada paquete, con fotos de eventos que hemos realizado.</p>
+    <div class="pfs">
+      <a class="pf up" href="15anos/">
+        <img loading="lazy" src="15anos/img/l_flores_verde.webp" alt="Quinceañera con vestido verde en la escalera decorada con flores" style="object-position:50% 30%">
+        <div class="tx"><span class="k">Básico · Premium · Luxury</span><h3>15 años</h3><p>Cuatro paquetes para la noche que soñó, con decoración, banquete, show y fotografía.</p><span class="go">Ver portafolio <i>→</i></span></div>
       </a>
-      <div class="up" style="--d:2">
-        <div class="list" id="list"></div>
-        <p class="list-note">Escríbenos con tu fecha y número de invitados, y te enviamos una cotización a la medida.</p>
-      </div>
+      <a class="pf b up" style="--d:2" href="bodas/">
+        <img loading="lazy" src="bodas/img/arco_flores.webp" alt="Novios besándose bajo un arco de flores naturales" style="object-position:50% 35%">
+        <div class="tx"><span class="k">Básico · Luxury</span><h3>Bodas</h3><p>Su boda en una casa campestre bajo un cielo estrellado, de la ceremonia a la hora loca.</p><span class="go">Ver portafolio <i>→</i></span></div>
+      </a>
+    </div>
+    <div class="more">
+      <div class="up"><h3>Otras celebraciones</h3><p>Escríbenos con tu fecha y número de invitados, y te enviamos una cotización a la medida.</p></div>
+      <div class="list up" style="--d:1" id="list"></div>
     </div>
   </div>
 </section>
@@ -240,7 +275,7 @@ footer nav a:hover{color:var(--sand)}
 <!-- SEDES -->
 <section class="band" id="sedes" style="background:var(--bg2)">
   <div class="wrap sedes">
-    <div class="ph rv"><img data-par src="15anos/img/b_salon2.jpg" alt="Quinceañera junto a la piscina de una casa campestre bajo luces"></div>
+    <div class="ph rv"><img loading="lazy" data-par src="15anos/img/b_salon2.webp" alt="Quinceañera junto a la piscina de una casa campestre bajo luces"></div>
     <div>
       <span class="kick up">Sedes</span>
       <h2 class="up">Casas campestres <em>y salones</em></h2>
@@ -286,22 +321,23 @@ const wa=t=>'https://wa.me/573023035472?text='+encodeURIComponent('Hola, quiero 
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Celebraciones
-const C=[['Bodas','bodas','bodas/'],['Cumpleaños','cumpleaños'],['Eventos empresariales','eventos empresariales'],['Grados','grados'],['Primeras comuniones','primeras comuniones'],['Aniversarios','aniversarios'],['Fiestas temáticas','fiestas temáticas']];
+const C=[['Cumpleaños','cumpleaños'],['Eventos empresariales','eventos empresariales'],['Grados','grados'],['Primeras comuniones','primeras comuniones'],['Aniversarios','aniversarios'],['Fiestas temáticas','fiestas temáticas']];
 $('#list').innerHTML=C.map(c=>`<a href="${c[2]||wa(c[1])}"><b>${esc(c[0])}</b><span>${c[2]?'Ver portafolio →':'Cotizar →'}</span></a>`).join('');
-$('#chips').innerHTML=`<a class="hot" href="15anos/">15 años · portafolio</a>`+C.map(c=>`<a ${c[2]?'class="hot" ':''}href="${c[2]||wa(c[1])}">${esc(c[0])}${c[2]?' · portafolio':''}</a>`).join('');
+$('#chips').innerHTML=`<a class="hot" href="15anos/">15 años · portafolio</a><a class="hot" href="bodas/">Bodas · portafolio</a>`+C.map(c=>`<a ${c[2]?'class="hot" ':''}href="${c[2]||wa(c[1])}">${esc(c[0])}${c[2]?' · portafolio':''}</a>`).join('');
 
 // Servicios
 const T=[
- ['b_casa74','El lugar','Casas campestres y salones','55% 50%'],
- ['b_deco_a','Decoración','El escenario de tus fotos','50% 55%'],
- ['l_mesa','Montaje','Mesas vestidas con flores','50% 55%'],
- ['l_pasabocas','Banquete','Cena, pasabocas y torta','35% 50%'],
- ['a_dj','Música','Sonido, luces y DJ','76% 40%'],
- ['l_hl_salsa','Show','Hora loca y animación','45% 50%'],
- ['b_foto1','Fotografía','Recuerdos para siempre','38% 50%'],
- ['b_vest_a','Vestidos','Para la noche soñada','50% 40%'],
+ ['15anos/img/b_casa74','El lugar','Casas campestres y salones','55% 50%'],
+ ['bodas/img/ceremonia_verde','Ceremonia','En zona verde, al aire libre','50% 55%'],
+ ['15anos/img/b_deco_a','Decoración','El escenario de tus fotos','50% 55%'],
+ ['bodas/img/mesa_lux','Montaje','Mesas vestidas con flores','50% 60%'],
+ ['bodas/img/neon_torta','Banquete','Cena, pasabocas y torta','50% 55%'],
+ ['bodas/img/brindis','Brindis','Con vino espumoso','50% 35%'],
+ ['15anos/img/a_dj','Música','Sonido, luces y DJ','76% 40%'],
+ ['bodas/img/salsa','Show','Pareja de salsa y hora loca','50% 40%'],
+ ['15anos/img/b_foto1','Fotografía','Recuerdos para siempre','38% 50%'],
 ];
-$('#rail').innerHTML=T.map(t=>`<figure class="tile"><div class="ph rv"><img src="15anos/img/${t[0]}.jpg" alt="${esc(t[2])}" style="object-position:${t[3]}"></div><figcaption><b>${esc(t[1])}</b><span>${esc(t[2])}</span></figcaption></figure>`).join('');
+$('#rail').innerHTML=T.map(t=>`<figure class="tile"><div class="ph rv"><img loading="lazy" src="${t[0]}.webp" alt="${esc(t[2])}" style="object-position:${t[3]}"></div><figcaption><b>${esc(t[1])}</b><span>${esc(t[2])}</span></figcaption></figure>`).join('');
 const rail=$('#rail');
 const step=d=>{const f=rail.querySelector('.tile');rail.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
 $('#prev').addEventListener('click',()=>step(-1));
