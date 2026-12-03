@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio 15 Años</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion · lujo discreto, elegante, para familias que eligen la fiesta de 15
+   IDEA   el folio impreso de una casa de eventos: carpeta negra con letra en oro y pliegos crema
+   PICTURE fotos reales de cada montaje, en arcos, mosaicos y franjas que se mueven al bajar
+   COLOUR negro #0E0C0B, crema #F3EBDD, oro #B8945A (acento), tinta #1C1612
+   TYPE   Bodoni Moda (títulos, cursiva) + Jost (texto)
+   LAYOUT portada a dos columnas; capítulo Básico en crema, Luxury en negro, comparación y contacto al final; en móvil todo en una columna */
+:root{--noir:#0E0C0B;--noir2:#18140F;--cream:#F3EBDD;--cream2:#E9DDC8;--gold:#B8945A;--gold2:#D6BC88;--ink:#1C1612;--muted:#7D7064;--mutedL:#B3A796;--line:rgba(184,148,90,.38)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;color-scheme:dark}
+body{background:var(--noir);color:var(--ink);font:300 17px/1.6 'Jost',system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:'Bodoni Moda',Georgia,serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,130px) 0}
+.dark{background:var(--noir);color:var(--cream)}
+.light{background:var(--cream);color:var(--ink)}
+.kick{font:500 13px/1.4 'Jost',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h2.t{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(46px,7vw,96px);line-height:1;letter-spacing:-.02em;margin:14px 0 22px;text-wrap:balance}
+h3.s{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:60ch;color:var(--muted)}
+.dark .lead{color:var(--mutedL)}
+.rule{height:1px;background:var(--line)}
+.dia{display:inline-block;width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px);background:rgba(14,12,11,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(184,148,90,.22)}
+.nav img{height:38px;width:auto}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none}
+.nav a{font:400 13px 'Jost';letter-spacing:.2em;text-transform:uppercase;color:var(--cream);text-decoration:none;padding:10px 0;display:inline-block}
+.nav a:hover,.nav a:focus-visible{color:var(--gold2)}
+.bar{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--gold)}
+
+/* HERO */
+.hero{position:relative;padding:130px 0 90px;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,80px);align-items:center}
+.hero .logo{width:150px;margin-bottom:34px}
+.hero h1{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;font-size:clamp(78px,12vw,176px);line-height:.86;letter-spacing:-.03em;color:var(--cream)}
+.hero h1 em{display:block;font-size:.42em;letter-spacing:0;color:var(--gold2);margin-bottom:12px}
+.hero .sub{display:flex;align-items:center;gap:18px;margin:30px 0 20px;font:400 15px 'Jost';letter-spacing:.3em;text-transform:uppercase;color:var(--gold2)}
+.hero .sub i{width:54px;height:1px;background:var(--gold)}
+.hero p{color:var(--mutedL);max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 26px;border:1px solid var(--gold);color:var(--cream);text-decoration:none;font:400 13px 'Jost';letter-spacing:.24em;text-transform:uppercase;transition:background .3s,color .3s}
+.btn.f{background:var(--gold);color:var(--noir)}
+.btn:hover,.btn:focus-visible{background:var(--gold2);color:var(--noir)}
+.halo{position:relative;aspect-ratio:4/5;max-width:520px;margin-left:auto;width:100%}
+.halo .sun{position:absolute;inset:-6% -8% auto auto;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,#C9A66B,#8E6D3D)}
+.halo .ring{position:absolute;inset:-9% -11% auto auto;width:84%;aspect-ratio:1;border-radius:50%;border:1px dashed rgba(214,188,136,.55);animation:spin 60s linear infinite}
+.halo .arch{position:absolute;inset:0;border-radius:999px 999px 0 0;overflow:hidden;outline:1px solid var(--line);outline-offset:12px}
+.halo .arch img{width:100%;height:100%;object-fit:cover;object-position:46% 40%;animation:kb 18s ease-in-out infinite alternate}
+.star{position:absolute;width:120px;height:120px;left:-40px;bottom:-30px;color:var(--gold);opacity:.7;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.14) translate(-2%,-2%)}}
+
+/* MARQUEE */
+.mq{overflow:hidden;border-block:1px solid var(--line);background:var(--noir2);padding:18px 0}
+.mq .tr{display:flex;gap:40px;width:max-content;animation:mq 38s linear infinite}
+.mq span{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(24px,3vw,38px);color:var(--gold2);white-space:nowrap;display:flex;align-items:center;gap:40px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.pm{overflow:hidden;padding:8px 0}
+.pm .tr{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+.pm img{height:clamp(170px,22vw,260px);width:auto;aspect-ratio:3/4;object-fit:cover}
+.pm.rev .tr{animation-direction:reverse}
+
+/* ÍNDICE */
+.idx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
+.card{position:relative;display:block;text-decoration:none;color:var(--cream);overflow:hidden;aspect-ratio:4/3;background:#000}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1);opacity:.82}
+.card:hover img,.card:focus-visible img{transform:scale(1.07)}
+.card .c{position:absolute;left:0;right:0;bottom:0;padding:110px 28px 26px;background:linear-gradient(to top,rgba(8,6,5,.95) 0%,rgba(8,6,5,.75) 45%,rgba(8,6,5,0) 100%);text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.card .c b{display:block;font:400 clamp(34px,4vw,56px)/1 'Bodoni Moda',serif;font-style:italic;margin-top:6px}
+.card .c span.k{font:500 12px 'Jost';letter-spacing:.3em;text-transform:uppercase;color:var(--gold2)}
+
+/* CAPÍTULOS */
+.open{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.pillars{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:26px;padding:18px 0;border-block:1px solid var(--line)}
+.pillars span{font:500 13px 'Jost';letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.wideph{position:relative;height:clamp(300px,52vw,620px);overflow:hidden;margin-top:56px}
+.wideph img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover}
+
+.blk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start;padding:clamp(56px,7vw,96px) 0;border-top:1px solid var(--line)}
+.blk.r{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.blk.r .txt{order:2}
+.num{font:400 22px 'Bodoni Moda',serif;color:var(--gold)}
+.lst{list-style:none;margin-top:24px}
+.lst li{padding:13px 0;border-bottom:1px solid var(--line);font-size:18px;line-height:1.35}
+.lst li small{display:block;font-size:15px;color:var(--muted);margin-top:3px}
+.dark .lst li small{color:var(--mutedL)}
+.lst li:first-child{border-top:1px solid var(--line)}
+.txt .stick{position:sticky;top:100px}
+
+.mos{display:grid;gap:14px}
+.mos figure{position:relative;overflow:hidden;background:#d9ccb6}
+.dark .mos figure{background:#221c16}
+.mos img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.mos figure:hover img{transform:scale(1.05)}
+figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 18px 16px;background:linear-gradient(to top,rgba(8,6,5,.92) 0%,rgba(8,6,5,.7) 40%,rgba(8,6,5,0) 100%);font:500 12.5px 'Jost';letter-spacing:.2em;text-transform:uppercase;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.m2{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(110px,12vw,160px)}
+.a6x3{grid-column:span 6;grid-row:span 3}.a4x3{grid-column:span 4;grid-row:span 3}.a2x3{grid-column:span 2;grid-row:span 3}
+.a3x2{grid-column:span 3;grid-row:span 2}.a3x3{grid-column:span 3;grid-row:span 3}.a4x2{grid-column:span 4;grid-row:span 2}.a2x2{grid-column:span 2;grid-row:span 2}.a6x2{grid-column:span 6;grid-row:span 2}.a6x4{grid-column:span 6;grid-row:span 4}
+
+/* REGALO */
+.gift{background:var(--noir);color:var(--cream);padding:clamp(48px,6vw,84px) clamp(22px,4vw,60px);margin-top:20px;position:relative}
+.gift .tag{display:inline-block;background:var(--gold);color:var(--noir);font:500 12px 'Jost';letter-spacing:.28em;text-transform:uppercase;padding:9px 14px}
+.gcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:40px}
+.gc .ph{aspect-ratio:4/5;overflow:hidden}
+.gc .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.gc:hover .ph img{transform:scale(1.05)}
+.gc h4{font:italic 400 30px/1.1 'Bodoni Moda',serif;margin:20px 0 6px}
+.gc .lst li{font-size:16.5px;padding:10px 0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.trio{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:8px}.trio img:first-child{grid-row:span 2}
+.quad{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px}
+
+/* LUXURY */
+.lux h2.t{color:var(--cream)}
+.lux .open .ph{position:relative;aspect-ratio:4/3;overflow:hidden;outline:1px solid var(--line);outline-offset:14px}
+.lux .open .ph img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover}
+.seal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:40px}
+.seal figure{position:relative;overflow:hidden;background:#221c16}
+.seal img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.seal figure:hover img{transform:scale(1.05)}
+.seal .cap{position:absolute;left:0;right:0;bottom:0;padding:110px 24px 22px;background:linear-gradient(to top,rgba(8,6,5,.95) 0%,rgba(8,6,5,.78) 45%,rgba(8,6,5,0) 100%);text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.seal .cap b{display:block;font:italic 400 clamp(22px,2.4vw,32px)/1.1 'Bodoni Moda',serif;color:var(--cream)}
+.seal .cap span{font:500 12px 'Jost';letter-spacing:.28em;text-transform:uppercase;color:var(--gold2)}
+.h1{grid-column:span 7;aspect-ratio:7/4.6}.h2{grid-column:span 5;aspect-ratio:5/4.6}.h3{grid-column:span 12;aspect-ratio:12/5.4}.h4{grid-column:span 6;aspect-ratio:3/2}.h5{grid-column:span 12;aspect-ratio:12/5.4}
+.s1{grid-column:span 5;aspect-ratio:3/4}.s2{grid-column:span 7;aspect-ratio:7/5.1}.s3{grid-column:span 7;aspect-ratio:7/4.6}.s4{grid-column:span 5;aspect-ratio:5/4.6}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:48px}
+.gh{display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-top:32px}
+.gh:first-child{margin-top:0}
+.gh em{font:400 26px 'Bodoni Moda',serif;color:var(--gold);font-style:normal}
+.gh span{font:500 12.5px 'Jost';letter-spacing:.28em;text-transform:uppercase;color:var(--gold2)}
+.cols3 .lst{margin-top:6px}.cols3 .lst li:first-child{border-top:0}.cols3 .lst li{font-size:17px}
+
+.car{position:relative;margin-top:48px}
+.car .rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.car .rail::-webkit-scrollbar{display:none}
+.car figure{flex:0 0 clamp(240px,30vw,380px);aspect-ratio:3/4;scroll-snap-align:start;overflow:hidden;position:relative}
+.car figure img{width:100%;height:100%;object-fit:cover}
+.car .ctl{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.car button{width:48px;height:48px;border:1px solid var(--gold);background:none;color:var(--gold2);font-size:20px;cursor:pointer}
+.car button:hover,.car button:focus-visible{background:var(--gold);color:var(--noir)}
+
+
+/* PREMIUM */
+.prem{background:#ECE2D1;position:relative}
+.base{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 30px;margin-top:34px;padding:22px 26px;border:1px solid var(--line);background:rgba(255,255,255,.35)}
+.base b{font:italic 400 clamp(22px,2.4vw,30px)/1.1 'Bodoni Moda',serif}
+.base .btn{color:var(--ink);border-color:var(--gold)}
+.base .btn:hover,.base .btn:focus-visible{color:var(--noir)}
+.pks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,30px);margin-top:40px}
+.pk{background:var(--noir);color:var(--cream);display:flex;flex-direction:column;position:relative;overflow:hidden}
+.pk::before{content:"";position:absolute;inset:12px;border:1px solid rgba(184,148,90,.3);pointer-events:none;z-index:2}
+.pk .ph2{display:grid;grid-template-columns:1fr 1fr;gap:4px;height:clamp(280px,30vw,400px)}
+img[src$="a_dj.jpg"]{object-position:76% 40%}
+.pk .ph2.three{grid-template-columns:1fr 1fr 1fr}
+.pk .ph2 figure{position:relative;overflow:hidden;margin:0;background:#221c16}
+.pk .ph2 img{width:100%;height:100%;object-fit:cover;animation:drift 16s ease-in-out infinite alternate}
+.pk .bd{padding:clamp(28px,3vw,44px) clamp(24px,3vw,44px) clamp(32px,3.4vw,48px);display:flex;flex-direction:column;flex:1}
+.pk .nm{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.pk h3{font:italic 400 clamp(44px,5vw,68px)/1 'Bodoni Moda',serif;letter-spacing:-.02em}
+.pk .rn{font:400 clamp(40px,4vw,56px)/1 'Bodoni Moda',serif;color:var(--gold);opacity:.55}
+.pk .plusb{margin-top:16px;font:500 12.5px 'Jost';letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+.pk .lst li{display:flex;gap:16px;align-items:baseline;font-size:19px}
+.pk .lst li::before{content:"+";font:400 26px/0.8 'Bodoni Moda',serif;color:var(--gold)}
+.pk .lst li small{color:var(--mutedL)}
+.pk .ft{margin-top:auto;padding-top:28px}
+.pk .btn{color:var(--cream)}
+@media (max-width:900px){.pks{grid-template-columns:1fr}}
+.cmp td.p{color:#6F6358;width:19%}
+.cmp td.p.up{color:var(--ink);font-family:'Bodoni Moda',serif;font-size:18px}
+.cmp td.p.up::before{content:"";display:inline-block;width:6px;height:6px;background:var(--gold);transform:rotate(45deg);margin-right:8px;vertical-align:3px}
+.cmp th.pm{color:var(--gold)}
+@media (min-width:601px){.cmp{min-width:820px}}
+
+/* COMPARACIÓN */
+.tw{overflow-x:auto;margin-top:40px}
+.cmp{width:100%;border-collapse:collapse;min-width:0}
+.cmp th{text-align:left;font:500 12.5px 'Jost';letter-spacing:.28em;text-transform:uppercase;color:var(--muted);padding:0 16px 18px 0;vertical-align:bottom}
+.cmp th.lx{color:var(--gold)}
+.cmp th b{display:block;font:italic 400 clamp(26px,3vw,40px)/1 'Bodoni Moda',serif;letter-spacing:0;text-transform:none;color:var(--ink);margin-top:6px}
+.cmp td{padding:16px 16px 16px 0;border-top:1px solid rgba(28,22,18,.13);vertical-align:top;font-size:16.5px;line-height:1.4}
+.cmp td.k{font:500 12px 'Jost';letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding-top:19px;width:14%}
+.cmp td.b{color:#6F6358;width:22%}
+.cmp td.l{color:var(--ink);font-weight:400}
+.cmp td.l.up{font-family:'Bodoni Moda',serif;font-size:18px}
+.cmp td.l.up::before{content:"";display:inline-block;width:7px;height:7px;background:var(--gold);transform:rotate(45deg);margin-right:10px;vertical-align:3px}
+.cmp tr.sec td{border-top:1px solid var(--gold);padding-top:26px;font:italic 400 24px 'Bodoni Moda',serif;color:var(--gold);letter-spacing:0;text-transform:none}
+.cmp .pend{color:#A39585;font-style:italic}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:14px;color:var(--muted)}
+
+/* ADICIONALES */
+.adds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px}
+.ad{background:var(--noir2);border:1px solid rgba(184,148,90,.25)}
+.ad .ph{aspect-ratio:4/5;overflow:hidden;background:#221c16}
+.ad .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.ad:hover .ph img{transform:scale(1.06)}
+.ad .ph.no{display:flex;align-items:center;justify-content:center;color:var(--gold);opacity:.55}
+.ad .b{padding:18px 18px 20px}
+.ad b{display:block;font:italic 400 24px/1.1 'Bodoni Moda',serif;color:var(--cream)}
+.ad small{display:block;color:var(--mutedL);font-size:14.5px;margin-top:6px}
+.ad.tx{display:flex;flex-direction:column;justify-content:space-between;padding:26px 24px;background:linear-gradient(160deg,#1E1913,#120F0C)}
+.ad.tx .b{padding:0}
+.ad.tx b{font-size:clamp(30px,3vw,40px);margin-top:40px}
+.ad.tx small{font-size:16px;max-width:34ch}
+.ad.w2{grid-column:span 2}
+.ad .tg{display:inline-block;margin-top:12px;font:500 10.5px 'Jost';letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);border:1px solid var(--line);padding:5px 8px}
+
+/* CONTACTO */
+.sedes{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 26px;margin-top:26px;padding:30px 0;border-block:1px solid var(--line)}
+.sedes span{font:400 clamp(22px,2.4vw,30px) 'Bodoni Moda',serif;color:var(--cream);white-space:nowrap}
+.ctc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;margin-top:80px}
+.ctc h2{font:italic 400 clamp(46px,6.4vw,88px)/1 'Bodoni Moda',serif;letter-spacing:-.02em;color:var(--cream)}
+.ase{border-top:1px solid var(--line)}
+.ase a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.ase a:hover .tel,.ase a:focus-visible .tel{color:var(--cream)}
+.ase .who{color:var(--mutedL);font-size:16px}
+.ase .tel{font:400 clamp(24px,2.6vw,32px) 'Jost';letter-spacing:.06em;color:var(--gold2);white-space:nowrap;transition:color .3s}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mutedL);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer img{height:54px;width:auto}
+
+/* ANIMACIONES DE ENTRADA (solo fotos y adornos) */
+.js .rv{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+.js .rv img{transform:scale(1.18);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{clip-path:inset(0)}
+.js .rv.in img{transform:scale(1)}
+.js .up{opacity:0;transform:translateY(26px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .up.in{opacity:1;transform:none}
+.draw{transform-origin:left;transform:scaleX(0);transition:transform 1.6s cubic-bezier(.7,0,.2,1)}
+.draw.in{transform:scaleX(1)}
+
+
+/* ===== MOVIMIENTO ===== */
+.dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hero .g,.lux>.wrap{position:relative;z-index:1}
+.lux{position:relative;overflow:hidden}
+.sheen{background:linear-gradient(100deg,var(--c1) 0%,var(--c1) 38%,var(--c2) 47%,#FFF1CF 50%,var(--c2) 53%,var(--c1) 62%,var(--c1) 100%);background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:sheen 7s ease-in-out infinite}
+.dark .sheen,.hero .sheen{--c1:var(--cream);--c2:var(--gold2)}
+.light .sheen{--c1:var(--ink);--c2:var(--gold)}
+@keyframes sheen{0%,25%{background-position:100% 0}70%,100%{background-position:0 0}}
+.js .wipe{clip-path:inset(0 100% 0 0);transition:clip-path 1.6s cubic-bezier(.7,0,.2,1)}
+.js .wipe.in{clip-path:inset(0 -10% 0 0)}
+.js [data-split] .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .1em 0;margin-right:-.06em}
+.js [data-split] .w>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*70ms)}
+.js [data-split].in .w>span{transform:none}
+.js .lst li,.js .pillars>*,.js .sedes>*{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*65ms)}
+.js .lst.in li,.js .pillars.in>*,.js .sedes.in>*{opacity:1;transform:none}
+.js .cmp tbody tr{opacity:0;transform:translateX(-14px);transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.js .cmp tbody tr.in{opacity:1;transform:none}
+.mos img,.seal img,.gc .ph img,.ad .ph img,.car figure img{animation:drift 16s ease-in-out infinite alternate}
+.mos figure:nth-child(2n) img,.seal figure:nth-child(2n) img{animation-duration:19s;animation-direction:alternate-reverse}
+@keyframes drift{from{scale:1.02}to{scale:1.1}}
+.px img{position:absolute!important;left:0;top:-8%;height:116%!important}
+.card{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.idx{perspective:1200px}
+.card .c{transform:translateZ(30px)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,244,214,.55),transparent);transform:skewX(-20deg);animation:swipe 4.5s ease-in-out infinite}
+.btn+.btn::after{animation-delay:1.2s}
+@keyframes swipe{0%,60%{left:-60%}100%{left:130%}}
+.gift .tag{position:relative;overflow:hidden}
+.gift .tag::after{content:"";position:absolute;inset:0 auto 0 -50%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);animation:swipe 3.8s ease-in-out infinite}
+.halo .sun{animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.04);opacity:.88}}
+.mq:hover .tr,.pm:hover .tr{animation-play-state:paused}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line)}
+.stats div{padding:clamp(30px,4vw,54px) 18px;text-align:center}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font:400 clamp(64px,9vw,120px)/1 'Bodoni Moda',serif;color:var(--gold2);font-variant-numeric:lining-nums}
+.stats span{display:block;margin-top:12px;font:500 13px 'Jost';letter-spacing:.26em;text-transform:uppercase;color:var(--mutedL)}
+.scrollcue{position:absolute;left:50%;bottom:26px;width:1px;height:56px;background:linear-gradient(var(--gold),transparent);z-index:1;animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (max-width:600px){.stats{grid-template-columns:1fr}.stats div+div{border-left:0;border-top:1px solid var(--line)}}
+
+@media (max-width:900px){
+ .hero .g,.open,.ctc{grid-template-columns:1fr}
+ .halo{max-width:420px;margin:30px auto 0}
+ .blk,.blk.r{grid-template-columns:1fr}
+ .blk.r .txt{order:0}
+ .txt .stick{position:static}
+ .gcols,.cols3{grid-template-columns:1fr}
+ .adds{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .s1,.s2,.s3,.s4,.h1,.h2,.h3,.h4,.h5{grid-column:span 12;aspect-ratio:4/3}
+ .nav ul{gap:2px 14px}
+}
+@media (max-width:600px){
+ .nav img{height:30px}.nav a{font-size:11.5px;letter-spacing:.14em}
+ .idx{grid-template-columns:1fr}
+ .m2{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}
+ .m2>*{grid-column:span 2!important;grid-row:span 2!important}
+ .adds{grid-template-columns:1fr 1fr;gap:12px}
+ .ad b{font-size:20px}
+ .cmp thead{display:none}
+ .cmp tr{display:grid;grid-template-columns:1fr;padding:12px 0;border-top:1px solid rgba(28,22,18,.13)}
+ .cmp td{border:0;padding:4px 0;width:auto!important}
+ .cmp tr:not(.sec) td:not(.k)::before{content:attr(data-l) " · "!important;display:inline!important;width:auto!important;height:auto!important;background:none!important;transform:none!important;margin:0!important;color:var(--gold);font:500 12px 'Jost';letter-spacing:.1em;text-transform:uppercase;vertical-align:baseline!important}
+ .cmp tr.sec{border-top:1px solid var(--gold)}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .js .rv,.js .up,.js .wipe{clip-path:none;opacity:1;transform:none}.js .rv img{transform:none}.draw{transform:none}
+ .js [data-split] .w>span,.js .lst li,.js .pillars>*,.js .sedes>*,.js .cmp tbody tr{opacity:1;transform:none}
+ .sheen{color:inherit!important;background:none}.dust{display:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<nav class="nav" aria-label="Secciones">
+  <a href="#inicio" aria-label="Inicio"><img src="img/logo.png" alt="Fiestas y Eventos Cali"></a>
+  <ul>
+    <li><a href="../">Inicio</a></li>
+    <li><a href="#basico">Básico</a></li>
+    <li><a href="#premium">Premium</a></li>
+    <li><a href="#luxury">Luxury</a></li>
+    <li><a href="#comparar">Comparar</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <span class="bar" id="bar"></span>
+</nav>
+
+<!-- PORTADA -->
+<header class="hero dark" id="inicio"><canvas class="dust" id="dust1" aria-hidden="true"></canvas><span class="scrollcue" aria-hidden="true"></span>
+  <div class="wrap g">
+    <div>
+      <img class="logo up" src="img/logo.png" alt="Fiestas y Eventos Cali">
+      <h1><em data-split>Portafolio</em><span class="sheen wipe" style="display:inline-block">15 Años</span></h1>
+      <div class="sub"><i class="draw"></i>Básico · Premium · Luxury</div>
+      <p>Elegancia, magia y los mejores momentos, reunidos en un solo lugar. Conoce todo lo que incluye cada paquete y elige la noche que sueñas.</p>
+      <div class="btns"><a class="btn f" href="#basico">Paquete Básico</a><a class="btn" href="#premium">Premium</a><a class="btn" href="#luxury">Paquete Luxury</a></div>
+    </div>
+    <div class="halo">
+      <div class="sun"></div><div class="ring"></div>
+      <div class="arch"><img src="img/hero.jpg" alt="Quinceañera con vestido rosa en el salón"></div>
+      <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><g stroke="currentColor" stroke-width=".8"><line x1="50" y1="0" x2="50" y2="100"/><line x1="0" y1="50" x2="100" y2="50"/><line x1="15" y1="15" x2="85" y2="85"/><line x1="85" y1="15" x2="15" y2="85"/><line x1="30" y1="4" x2="70" y2="96"/><line x1="70" y1="4" x2="30" y2="96"/><line x1="4" y1="30" x2="96" y2="70"/><line x1="4" y1="70" x2="96" y2="30"/></g></svg>
+    </div>
+  </div>
+</header>
+
+<div class="mq" aria-hidden="true"><div class="tr" id="mq1"></div></div>
+
+<!-- ÍNDICE -->
+<section class="band light">
+  <div class="wrap">
+    <span class="kick">Cuatro experiencias</span>
+    <h2 class="t" data-split>Elige tu paquete</h2>
+    <p class="lead">El Básico reúne decoración, banquete, música y servicio en una casa campestre. Los Premium toman todo el Básico y le suman experiencias. El Luxury eleva cada detalle: mesas espejo, sillas golden, cristalería rococó, DJ en vivo y pista de cristal incluida.</p>
+    <div class="idx">
+      <a class="card" href="#basico"><img src="img/b_card.jpg" alt="Mesa redonda vestida del paquete Básico" style="object-position:50% 55%"><div class="c"><span class="k">Capítulo I</span><b>Paquete Básico</b></div></a>
+      <a class="card" href="#premium1"><img src="img/a_barra.jpg" alt="Barra de cócteles del paquete Premium 1" style="object-position:50% 40%"><div class="c"><span class="k">Capítulo II · Básico + barra y 360°</span><b>Premium 1</b></div></a>
+      <a class="card" href="#premium2"><img src="img/l_pista.jpg" alt="Pista de cristal del paquete Premium 2" style="object-position:50% 78%"><div class="c"><span class="k">Capítulo II · Básico + pista, neblina y DJ</span><b>Premium 2</b></div></a>
+      <a class="card" href="#luxury"><img src="img/l_mesa.jpg" alt="Mesa espejo con cristalería rococó del paquete Luxury" style="object-position:50% 60%"><div class="c"><span class="k">Capítulo III</span><b>Paquete Luxury</b></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="dark" style="padding:0">
+  <div class="wrap"><div class="stats" id="stats">
+    <div><b data-n="8">8</b><span>Horas de celebración</span></div>
+    <div><b data-n="7">7</b><span>Sedes disponibles</span></div>
+    <div><b data-n="4">4</b><span>Paquetes para elegir</span></div>
+  </div></div>
+</section>
+
+<!-- ============ BÁSICO ============ -->
+<section class="band light" id="basico" style="padding-top:0">
+  <div class="wrap">
+    <div class="rule draw" style="margin-bottom:clamp(56px,7vw,96px)"></div>
+    <div class="open">
+      <div><span class="kick">Capítulo I · Paquete</span><h2 class="t" style="font-size:clamp(64px,11vw,150px);margin-bottom:0"><span class="sheen wipe" style="display:inline-block;padding-right:.08em">Básico</span></h2></div>
+      <div>
+        <h3 class="s" data-split style="font-style:italic">Un evento hecho realidad</h3>
+        <p class="lead" style="margin-top:12px">Elegancia, magia y los mejores momentos, reunidos en un solo lugar.</p>
+        <div class="pillars"><span>Decoración</span><i class="dia"></i><span>Banquete</span><i class="dia"></i><span>Fotografía</span><i class="dia"></i><span>DJ y hora loca</span></div>
+      </div>
+    </div>
+    <div class="wideph rv"><img data-par src="img/b_salon2.jpg" alt="Quinceañera junto a la piscina bajo el cielo estrellado" style="object-position:50% 45%"></div>
+
+    <div class="blk">
+      <div class="txt"><div class="stick">
+        <span class="num">I.</span> <span class="kick">El lugar</span>
+        <h3 class="s" style="margin-top:12px">Casa campestre bajo un cielo estrellado</h3>
+        <ul class="lst">
+          <li>Casa campestre con cielo estrellado</li>
+          <li>8 horas de celebración</li>
+          <li>Espacio privado para la quinceañera</li>
+          <li>Servicio de portería</li>
+        </ul>
+      </div></div>
+      <div class="mos m2">
+        <figure class="a6x3 rv"><img src="img/b_casa74.jpg" alt="Fachada iluminada de la Casa 74 con piscina"><figcaption>Casa campestre</figcaption></figure>
+        <figure class="a6x2 rv"><img src="img/b_piscina.jpg" alt="Zona de piscina con letras iluminadas" style="object-position:50% 60%"><figcaption>Zona verde y piscina</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="blk r">
+      <div class="txt"><div class="stick">
+        <span class="num">II.</span> <span class="kick">Decoración</span>
+        <h3 class="s" style="margin-top:12px">El escenario de tus fotos</h3>
+        <ul class="lst">
+          <li>Gradas decoradas con flores naturales</li>
+          <li>Decoración principal para fotografías</li>
+          <li>Letras iluminadas con el nombre de la quinceañera y el #15</li>
+          <li>Silla para la quinceañera</li>
+          <li>Candelabro</li>
+          <li>Cofre y caballete decorado</li>
+          <li>2 volcanes<small>Pólvora fría</small></li>
+        </ul>
+      </div></div>
+      <div class="mos m2">
+        <figure class="a6x2 rv"><img src="img/b_deco_a.jpg" alt="Decoración principal con silla, globos dorados y letras 15" style="object-position:50% 55%"><figcaption>Decoración principal</figcaption></figure>
+        <figure class="a3x3 rv"><img src="img/b_deco_b.jpg" alt="Quinceañera con vestido rojo frente a la decoración principal" style="object-position:62% 50%"></figure>
+        <figure class="a3x3 rv"><img src="img/b_gradas.jpg" alt="Quinceañera en las gradas con flores y volcanes" style="object-position:50% 50%"><figcaption>Gradas con flores y volcanes</figcaption></figure>
+        <figure class="a6x2 rv"><img src="img/b_natalia.jpg" alt="Letras iluminadas con el nombre Natalia junto a la piscina" style="object-position:40% 62%"><figcaption>Tu nombre en luces</figcaption></figure>
+        <figure class="a6x3 rv"><img src="img/b_katalina.jpg" alt="Quinceañera junto a sus letras iluminadas Katalina" style="object-position:50% 60%"></figure>
+      </div>
+    </div>
+
+    <div class="blk">
+      <div class="txt"><div class="stick">
+        <span class="num">III.</span> <span class="kick">Montaje de mesas</span>
+        <h3 class="s" style="margin-top:12px">Cada mesa, vestida</h3>
+        <ul class="lst">
+          <li>Sillas Tiffany doradas o plateadas</li>
+          <li>Mesas redondas vestidas<small>Plato base, servilleta de tela y centro de mesa con arreglo floral</small></li>
+          <li>Cristalería y menaje completo</li>
+        </ul>
+      </div></div>
+      <div class="mos m2">
+        <figure class="a6x3 rv"><img src="img/b_mesa1.jpg" alt="Mesa redonda vestida con plato base dorado y arreglo floral"><figcaption>Mesas redondas vestidas</figcaption></figure>
+        <figure class="a6x4 rv"><img src="img/b_valerie.jpg" alt="Mesa redonda con sillas Tiffany junto a la piscina" style="object-position:50% 55%"><figcaption>Sillas Tiffany</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="blk r">
+      <div class="txt"><div class="stick">
+        <span class="num">IV.</span> <span class="kick">Banquete</span>
+        <ul class="lst">
+          <li>Menú para los invitados<small>Dos carnes (pollo y cerdo), ensalada y arroz a elección</small></li>
+          <li>Mesa de pasabocas<small>Uno por persona: shots, fresas chocolatadas, mini cupcakes y mini brownies</small></li>
+          <li>Torta sin pastillaje<small>Vainilla, naranja o envinada</small></li>
+          <li>Bebidas durante todo el evento<small>Gaseosa Coca-Cola, agua y hielo</small></li>
+          <li>Brindis con vino espumoso</li>
+        </ul>
+        <div style="margin-top:44px"><span class="num">V.</span> <span class="kick">Música y servicio</span></div>
+        <ul class="lst">
+          <li>Sonido profesional, micrófono, iluminación y DJ discomano</li>
+          <li>Jefe de protocolo y/o coordinador</li>
+          <li>Meseros</li>
+        </ul>
+      </div></div>
+      <div class="mos m2">
+        <figure class="a3x3 rv"><img src="img/b_pasabocas.jpg" alt="Mesa de pasabocas dulces"><figcaption>Mesa de pasabocas</figcaption></figure>
+        <figure class="a3x3 rv"><img src="img/b_selfie.jpg" alt="Quinceañera junto a la torta y la mesa de pasabocas" style="object-position:48% 50%"><figcaption>Torta y pasabocas</figcaption></figure>
+        <figure class="a6x2 rv"><img src="img/b_deco2.jpg" alt="Decoración con letras 15 iluminadas y flores"></figure>
+      </div>
+    </div>
+
+    <!-- REGALO DEL MES -->
+    <div class="gift" id="regalo">
+      <span class="tag">Obsequio especial del mes</span>
+      <h2 class="t" data-split style="color:var(--cream)">Nuestro regalo</h2>
+      <p class="lead">Incluido al contratar tu paquete este mes.</p>
+      <div class="gcols">
+        <div class="gc">
+          <div class="ph duo"><img src="img/b_vest_a.jpg" alt="Quinceañera con vestido rojo de lujo" style="object-position:50% 40%"><img src="img/b_vest_b.jpg" alt="Vestido vinotinto con cola sobre la pista de cristal" style="object-position:50% 50%"></div>
+          <h4>Vestidos</h4>
+          <ul class="lst"><li>Vestido de 15 años de lujo<small>Línea general</small></li><li>Vestido de cambio</li></ul>
+        </div>
+        <div class="gc">
+          <div class="ph quad"><img src="img/b_foto1.jpg" alt="Sesión de fotos de quinceañera con caballo" style="object-position:38% 50%"><img src="img/b_foto2.jpg" alt="Quinceañera sonriendo entre volcanes" style="object-position:50% 40%"><img src="img/b_foto3.jpg" alt="Quinceañera con sus chambelanes" style="object-position:50% 45%"><img src="img/b_foto4.jpg" alt="Quinceañera bailando en la hora loca" style="object-position:40% 40%"></div>
+          <h4>Paquete de fotografía</h4>
+          <ul class="lst"><li>Estudio de pre 15 años<small>30 fotos digitales</small></li><li>Cuadro de entrada<small>50 × 70 cm</small></li><li>Cubrimiento desde la recepción hasta la hora loca<small>Fotos digitales ilimitadas</small></li><li>Photobook 20 × 60<small>50 fotos escogidas</small></li></ul>
+        </div>
+        <div class="gc">
+          <div class="ph"><img src="img/b_hora2.jpg" alt="Pareja de salsa en show de hora loca" style="object-position:50% 35%"></div>
+          <h4>Hora loca</h4>
+          <ul class="lst"><li>Show de pareja de salsa</li><li>Animación para todos los invitados</li><li>Pistola de CO₂<small>No incluye accesorios</small></li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pm light" aria-hidden="true" style="background:var(--cream)"><div class="tr" id="pm1"></div></div>
+
+<!-- ============ PREMIUM ============ -->
+<section class="band light prem" id="premium">
+  <div class="wrap">
+    <div class="open">
+      <div><span class="kick">Capítulo II · Paquetes</span><h2 class="t" style="font-size:clamp(64px,11vw,150px);margin-bottom:0"><span class="sheen wipe" style="display:inline-block;padding-right:.08em">Premium</span></h2></div>
+      <div>
+        <h3 class="s" data-split style="font-style:italic">Todo el Básico, y algo más</h3>
+        <p class="lead" style="margin-top:12px">Dos paquetes que toman todo lo que incluye el Paquete Básico y le suman experiencias para que la fiesta brille todavía más.</p>
+      </div>
+    </div>
+    <div class="base up"><b>Ambos incluyen todo el Paquete Básico</b><a class="btn" href="#basico">Ver lo que incluye</a></div>
+    <div class="pks">
+      <article class="pk" id="premium1">
+        <div class="ph2">
+          <figure class="rv"><img src="img/a_barra.jpg" alt="Barra de cócteles con bartender" style="object-position:50% 35%"><figcaption>Barra de cócteles</figcaption></figure>
+          <figure class="rv"><img src="img/a_360.jpg" alt="Plataforma 360° con quinceañera" style="object-position:50% 40%"><figcaption>Plataforma 360°</figcaption></figure>
+        </div>
+        <div class="bd">
+          <div class="nm"><h3 data-split>Premium 1</h3><span class="rn">I</span></div>
+          <div class="plusb">Básico +</div>
+          <ul class="lst">
+            <li><span>Barra de cócteles<small>Cócteles con licor y sin licor</small></span></li>
+            <li><span>Plataforma 360°<small>2 horas</small></span></li>
+          </ul>
+          <div class="ft"><a class="btn" href="#comparar">Comparar paquetes</a></div>
+        </div>
+      </article>
+      <article class="pk" id="premium2">
+        <div class="ph2 three">
+          <figure class="rv"><img src="img/l_pista.jpg" alt="Pista de cristal con luces y flores" style="object-position:30% 80%"><figcaption>Pista de cristal</figcaption></figure>
+          <figure class="rv"><img src="img/a_neblina.jpg" alt="Quinceañera bailando con neblina" style="object-position:50% 50%"><figcaption>Neblina</figcaption></figure>
+          <figure class="rv"><img src="img/a_dj.jpg" alt="DJ en vivo en su cabina" style="object-position:78% 40%"><figcaption>DJ en vivo</figcaption></figure>
+        </div>
+        <div class="bd">
+          <div class="nm"><h3 data-split>Premium 2</h3><span class="rn">II</span></div>
+          <div class="plusb">Básico +</div>
+          <ul class="lst">
+            <li><span>Pista de cristal<small>Con luces y flores</small></span></li>
+            <li><span>Neblina</span></li>
+            <li><span>DJ en vivo</span></li>
+          </ul>
+          <div class="ft"><a class="btn" href="#comparar">Comparar paquetes</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LUXURY ============ -->
+<section class="band dark lux" id="luxury"><canvas class="dust" id="dust2" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="open">
+      <div>
+        <span class="kick">Capítulo III · Paquete</span>
+        <h2 class="t" style="font-size:clamp(64px,11vw,150px);margin-bottom:18px"><span class="sheen wipe" style="display:inline-block;padding-right:.08em">Luxury</span></h2>
+        <h3 class="s" data-split style="font-style:italic;color:var(--gold2)">Más elegante. Más completo. Inolvidable.</h3>
+        <p class="lead" style="margin-top:14px">Nuestra experiencia más exclusiva para celebrar sus 15: casa campestre con cielo estrellado, mesas espejo, cristalería rococó, DJ profesional en vivo y pista de cristal con luces y flores. Todo en un solo lugar.</p>
+        <div class="pillars"><span>Ambientación</span><i class="dia"></i><span>Banquete</span><i class="dia"></i><span>Show</span><i class="dia"></i><span>DJ en vivo</span></div>
+      </div>
+      <div class="ph rv"><img data-par src="img/l_portada.jpg" alt="Quinceañera con corona y vestido rosa" style="object-position:40% 40%"></div>
+    </div>
+
+    <div style="margin-top:clamp(80px,10vw,140px)"><span class="kick">El sello Luxury</span><h2 class="t" data-split>Detalles que se notan</h2><p class="lead">Cada elemento del montaje está pensado para que el salón luzca impecable en persona y en cada fotografía.</p></div>
+    <div class="seal">
+      <figure class="s1 rv px"><img data-par src="img/l_mesa.jpg" alt="Mesa espejo con cristalería rococó"><div class="cap"><span>Montaje</span><b>Mesas espejo y cristalería rococó</b></div></figure>
+      <figure class="s2 rv px"><img data-par src="img/l_salon.jpg" alt="Salón con sillas golden y mesas espejo" style="object-position:50% 65%"><div class="cap"><span>Montaje</span><b>Sillas golden</b></div></figure>
+      <figure class="s3 rv px"><img data-par src="img/l_pista.jpg" alt="Pista de cristal iluminada frente a la decoración principal" style="object-position:50% 80%"><div class="cap"><span>Incluida</span><b>Pista de cristal con luces y flores</b></div></figure>
+      <figure class="s4 rv px"><img data-par src="img/l_deco2.jpg" alt="Decoración en flores con silla quinceañera, letras 15 y pista de cristal" style="object-position:40% 50%"><div class="cap"><span>Ambientación</span><b>Decoración en flores y silla quinceañera</b></div></figure>
+    </div>
+
+    <div style="margin-top:clamp(80px,10vw,130px)"><span class="kick">Paquete Luxury 15 Años</span><h2 class="t" data-split>Lo que incluye</h2></div>
+    <div class="cols3">
+      <div>
+        <div class="gh"><em>I.</em><span>Ambientación</span></div>
+        <ul class="lst">
+          <li>Casa campestre con cielo estrellado</li>
+          <li>8 horas de celebración</li>
+          <li>Espacio privado para la quinceañera</li>
+          <li>Gradas decoradas con flores naturales</li>
+          <li>Decoración principal para fotos en flores</li>
+          <li>Letras iluminadas en LED<small>Nombre de la quinceañera y el #15</small></li>
+          <li>Silla para la quinceañera</li>
+          <li>Candelabro</li>
+          <li>Cofre y caballete decorado</li>
+          <li>Pista de cristal con luces y flores</li>
+          <li>2 volcanes<small>Pólvora fría</small></li>
+        </ul>
+      </div>
+      <div>
+        <div class="gh"><em>II.</em><span>Montaje de mesas</span></div>
+        <ul class="lst">
+          <li>Sillas golden</li>
+          <li>Mesas espejo con montaje<small>Plato base, servilleta y arreglo floral grande</small></li>
+          <li>Cristalería rococó y menaje</li>
+        </ul>
+        <div class="gh"><em>III.</em><span>Banquete</span></div>
+        <ul class="lst">
+          <li>Comida a dos carnes<small>Pollo y res, ensalada y arroz a escoger</small></li>
+          <li>Mesa de pasabocas dulces<small>Uno por persona: shots, fresas chocolatadas, mini cupcakes y mini brownies</small></li>
+          <li>Torta real decorada de 3 pisos<small>Vainilla, naranja o envinada</small></li>
+          <li>Gaseosa Coca-Cola, agua y hielo<small>Durante todo el evento</small></li>
+          <li>Champaña para el brindis<small>Vino espumoso</small></li>
+        </ul>
+      </div>
+      <div>
+        <div class="gh"><em>IV.</em><span>Música y show</span></div>
+        <ul class="lst">
+          <li>DJ en vivo profesional<small>Sonido profesional, micrófono e iluminación</small></li>
+          <li>Hora loca<small>Show de pareja de salsa, animación de hora loca y pistola de CO₂. No incluye accesorios</small></li>
+        </ul>
+        <div class="gh"><em>V.</em><span>Servicio</span></div>
+        <ul class="lst">
+          <li>Jefe de protocolo y/o coordinador</li>
+          <li>Meseros</li>
+          <li>Servicio de portería</li>
+        </ul>
+        <div class="gh"><em>VI.</em><span>Obsequio del mes</span></div>
+        <ul class="lst">
+          <li>Vestidos<small>Vestido de 15 años de lujo y vestido de cambio</small></li>
+          <li>Paquete de fotografía<small>Estudio pre 15, cuadro de entrada 50 × 70, cubrimiento hasta la hora loca y photobook 20 × 60</small></li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top:clamp(80px,10vw,130px)"><span class="kick">Música y show</span><h2 class="t" data-split>Hora loca</h2><p class="lead">Show de pareja de salsa, animación para todos y pistola de CO₂ sobre la pista de cristal, con el DJ en vivo marcando el ritmo.</p></div>
+    <div class="seal">
+      <figure class="h1 rv px"><img data-par src="img/l_hl_salsa.jpg" alt="Pareja de salsa bailando en la pista de cristal" style="object-position:45% 50%"><div class="cap"><span>Show</span><b>Pareja de salsa</b></div></figure>
+      <figure class="h2 rv px"><img data-par src="img/l_hl_grupo.jpg" alt="Invitados celebrando la hora loca con globos" style="object-position:50% 45%"><div class="cap"><span>Animación</span><b>Para todos los invitados</b></div></figure>
+    </div>
+
+    <div class="car" aria-label="Galería Luxury">
+      <div class="rail" id="rail">
+        <figure><img src="img/l_flores.jpg" alt="Decoración en flores con silla y letras LED" style="object-position:40% 50%"><figcaption>Decoración en flores</figcaption></figure>
+        <figure><img src="img/l_pasabocas.jpg" alt="Mesa de pasabocas y torta" style="object-position:35% 50%"><figcaption>Pasabocas y torta</figcaption></figure>
+        <figure><img src="img/l_flores_verde.jpg" alt="Quinceañera con vestido verde en la escalera decorada con flores" style="object-position:48% 40%"><figcaption>Decoración en flores</figcaption></figure>
+                <figure><img src="img/l_zapatos.jpg" alt="Zapatos plateados sobre el vestido rosa" style="object-position:40% 50%"></figure>
+      </div>
+      <div class="ctl"><button type="button" id="prev" aria-label="Foto anterior">←</button><button type="button" id="next" aria-label="Foto siguiente">→</button></div>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div class="tr" id="mq2"></div></div>
+
+<!-- ============ COMPARACIÓN ============ -->
+<section class="band light" id="comparar">
+  <div class="wrap">
+    <span class="kick">Compara</span>
+    <h2 class="t" data-split>Del Básico al Luxury</h2>
+    <p class="lead">Todo lo que incluye cada paquete, punto por punto. El rombo dorado marca lo que cada paquete suma o mejora frente al Básico.</p>
+    <div class="tw">
+      <table class="cmp">
+        <thead><tr><th></th><th>Paquete<b>Básico</b></th><th class="pm">Paquete<b>Premium 1</b></th><th class="pm">Paquete<b>Premium 2</b></th><th class="lx">Paquete<b>Luxury</b></th></tr></thead>
+        <tbody id="cmp"></tbody>
+      </table>
+    </div>
+    <div class="legend"><span><i class="dia"></i> Suma o mejora frente al Básico</span></div>
+  </div>
+</section>
+
+<!-- ============ ADICIONALES ============ -->
+<section class="band dark" id="adicionales">
+  <div class="wrap">
+    <span class="kick">Personaliza tu fiesta</span>
+    <h2 class="t" data-split>Adicionales</h2>
+    <p class="lead">Servicios que puedes sumar a tu paquete. Algunos ya vienen incluidos en los Premium o en el Luxury, como indica cada tarjeta.</p>
+    <div class="adds" id="adds"></div>
+  </div>
+</section>
+
+<div class="pm rev" aria-hidden="true" style="background:var(--noir)"><div class="tr" id="pm2"></div></div>
+
+<!-- ============ CONTACTO ============ -->
+<section class="band dark" id="contacto">
+  <div class="wrap">
+    <div style="text-align:center"><span class="kick">Sedes disponibles</span></div>
+    <div class="sedes"><span>Casa 74</span><i class="dia"></i><span>Casa 4</span><i class="dia"></i><span>Casa 5</span><i class="dia"></i><span>Casa Pance</span><i class="dia"></i><span>Mansión Vallano</span><i class="dia"></i><span>Orquideorama</span><i class="dia"></i><span>Salón Granada</span></div>
+    <div class="ctc">
+      <div><img src="img/logo.png" alt="Fiestas y Eventos Cali" style="width:140px;margin-bottom:26px"><h2 data-split>Tu fiesta, nuestra pasión</h2></div>
+      <div class="ase">
+        <a href="https://wa.me/573023035472"><span class="who">Asesora · Ángela Morales García</span><span class="tel">302 303 5472</span></a>
+        <a href="https://wa.me/573184171201"><span class="who">Asesora · Stephany López</span><span class="tel">318 417 1201</span></a>
+        <a href="https://www.instagram.com/fiestasyeventoscali02/"><span class="who">Instagram</span><span class="tel" style="font-size:clamp(18px,2vw,22px)">@fiestasyeventoscali02</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="dark"><div class="wrap"><img src="img/logo.png" alt="Fiestas y Eventos Cali"><span>Fiestas y Eventos Cali · Portafolio 15 Años</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// Franjas de texto
+const words=['Paquete Básico','Paquete Premium','Paquete Luxury','15 Años','Fiestas y Eventos Cali','Tu evento, nuestra pasión'];
+const line=words.map(w=>`<span>${esc(w)}<i class="dia"></i></span>`).join('');
+['mq1','mq2'].forEach(id=>{$('#'+id).innerHTML=line+line+line+line});
+
+// Franjas de fotos
+const strip=(id,arr)=>{const h=arr.map(f=>`<img src="img/${f}.jpg" alt="">`).join('');$('#'+id).innerHTML=h+h};
+strip('pm1',['b_vest_a','b_natalia','b_mesa1','b_deco_a','b_foto2','b_casa74','b_katalina','b_selfie','b_gradas','b_foto3']);
+strip('pm2',['l_pista','l_mesa','l_flores_verde','l_salon','l_hl_salsa','l_flores','l_show','l_deco2','l_pasabocas','l_zapatos']);
+
+// Comparación
+const R=[
+ ['s','El lugar'],
+ ['Lugar','Casa campestre con cielo estrellado','Casa campestre con cielo estrellado'],
+ ['Duración','8 horas de celebración','8 horas de celebración'],
+ ['Privado','Espacio privado para la quinceañera','Espacio privado para la quinceañera'],
+ ['Portería','Servicio de portería','Servicio de portería'],
+ ['s','Decoración'],
+ ['Gradas','Gradas decoradas con flores naturales','Gradas decoradas con flores naturales'],
+ ['Principal','Decoración principal para fotografías','Decoración principal para fotos en flores',1],
+ ['Letras','Letras iluminadas con el nombre y el #15','Letras iluminadas en LED con el nombre y el #15'],
+ ['Silla','Silla para la quinceañera','Silla para la quinceañera'],
+ ['Candelabro','Candelabro','Candelabro'],
+ ['Cofre','Cofre y caballete decorado','Cofre y caballete decorado'],
+ ['Volcanes','2 volcanes de pólvora fría','2 volcanes de pólvora fría'],
+ ['Pista','Adicional','Pista de cristal con luces y flores, incluida',1,'Adicional','Pista de cristal con luces y flores, incluida'],
+ ['s','Montaje de mesas'],
+ ['Sillas','Tiffany doradas o plateadas','Sillas golden',1],
+ ['Mesas','Redondas vestidas, centro de mesa con arreglo floral','Mesas espejo con plato base, servilleta y arreglo floral grande',1],
+ ['Cristalería','Cristalería y menaje completo','Cristalería rococó y menaje',1],
+ ['s','Banquete'],
+ ['Menú','Dos carnes (pollo y cerdo), ensalada y arroz','Dos carnes (pollo y res), ensalada y arroz',1],
+ ['Pasabocas','Uno por persona','Uno por persona'],
+ ['Torta','Torta sin pastillaje','Torta real decorada de 3 pisos',1],
+ ['Bebidas','Gaseosa Coca-Cola, agua y hielo','Gaseosa Coca-Cola, agua y hielo'],
+ ['Brindis','Vino espumoso','Champaña (vino espumoso)'],
+ ['s','Música, show y servicio'],
+ ['Música','Sonido profesional, micrófono, iluminación y DJ discomano','Sonido profesional, micrófono, iluminación y DJ en vivo profesional',1,'Sonido profesional, micrófono, iluminación y DJ discomano','Sonido profesional, micrófono, iluminación y DJ en vivo'],
+ ['Hora loca','Obsequio del mes: show de pareja de salsa, animación y pistola de CO₂','Incluida: show de pareja de salsa, animación y pistola de CO₂'],
+ ['Protocolo','Jefe de protocolo y/o coordinador','Jefe de protocolo y/o coordinador'],
+ ['Meseros','Meseros','Meseros'],
+ ['s','Experiencias extra'],
+ ['Barra','Adicional','Adicional',0,'Barra de cócteles incluida','Adicional'],
+ ['360°','Adicional','Adicional',0,'Plataforma 360° incluida (2 horas)','Adicional'],
+ ['Neblina','Adicional','Adicional',0,'Adicional','Neblina incluida'],
+ ['s','Obsequio del mes'],
+ ['Vestidos','Vestido de 15 años de lujo y vestido de cambio','Vestido de 15 años de lujo y vestido de cambio'],
+ ['Fotografía','Estudio pre 15, cuadro 50 × 70, cubrimiento y photobook','Estudio pre 15, cuadro 50 × 70, cubrimiento y photobook'],
+];
+$('#cmp').innerHTML=R.map(r=>{
+ if(r[0]==='s')return `<tr class="sec"><td colspan="5">${esc(r[1])}</td></tr>`;
+ const b=r[1],l=r[2],p1=r[4]??b,p2=r[5]??b;
+ const pc=(v,n)=>`<td class="p${v!==b?' up':''}" data-l="${n}">${esc(v)}</td>`;
+ return `<tr><td class="k">${esc(r[0])}</td><td class="b" data-l="Básico">${esc(b)}</td>${pc(p1,'Premium 1')}${pc(p2,'Premium 2')}<td class="l${r[3]?' up':''}" data-l="Luxury">${esc(l)}</td></tr>`;
+}).join('');
+
+// Adicionales
+const A=[
+ ['l_pista','Pista de cristal','Con luces y flores','Incluida en Premium 2 y Luxury'],
+ ['a_360','Plataforma 360°','2 horas','Incluida en Premium 1'],
+ ['a_barra','Barra de cócteles','Cócteles con licor y sin licor','Incluida en Premium 1'],
+ ['a_ventury','Ventury','',''],
+ ['a_neblina','Neblina','','Incluida en Premium 2'],
+ ['a_dj','DJ en vivo','','Incluido en Premium 2 y Luxury'],
+ ['','Plato valluno','Tipo cóctel: empanada, marranita y aborrajado con guacamole','',1],
+];
+$('#adds').innerHTML=A.map(a=>`<div class="ad${a[0]?'':' tx'}${a[4]?' w2':''}">${a[0]?`<div class="ph rv"><img src="img/${a[0]}.jpg" alt="${esc(a[1])}"></div>`:'<i class="dia"></i>'}<div class="b"><b>${esc(a[1])}</b>${a[2]?`<small>${esc(a[2])}</small>`:''}${a[3]?`<span class="tg">${esc(a[3])}</span>`:''}</div></div>`).join('');
+
+
+// Títulos palabra por palabra
+document.querySelectorAll('[data-split]').forEach(el=>{
+  let i=0;
+  const walk=n=>{[...n.childNodes].forEach(c=>{
+    if(c.nodeType===3){
+      const f=document.createDocumentFragment();
+      c.textContent.split(/(\s+)/).forEach(p=>{
+        if(!p)return;
+        if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p));return}
+        const w=document.createElement('span');w.className='w';
+        const inn=document.createElement('span');inn.textContent=p;inn.style.setProperty('--i',i++);
+        w.appendChild(inn);f.appendChild(w);
+      });
+      c.replaceWith(f);
+    }else if(c.nodeType===1)walk(c);
+  })};
+  walk(el);
+});
+// Índices para cascadas
+document.querySelectorAll('.lst,.pillars,.sedes').forEach(l=>[...l.children].forEach((c,i)=>c.style.setProperty('--i',i)));
+
+// Revelado al entrar en pantalla
+const els=document.querySelectorAll('.rv,.up,.draw,.wipe,[data-split],.lst,.pillars,.sedes,.cmp tbody tr');
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(el=>io.observe(el));
+}else els.forEach(el=>el.classList.add('in'));
+setTimeout(()=>document.querySelectorAll('.hero .up,.hero .draw,.hero .wipe,.hero [data-split]').forEach(el=>el.classList.add('in')),150);
+
+// Parallax suave y barra de progreso
+const pars=[...document.querySelectorAll('[data-par]')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let tick=false;
+const onScroll=()=>{
+  const d=document.documentElement,max=d.scrollHeight-innerHeight;
+  $('#bar').style.width=(max>0?scrollY/max*100:0)+'%';
+  if(!reduce)pars.forEach(im=>{const r=im.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=(r.top+r.height/2-innerHeight/2)/innerHeight;im.style.transform=`translateY(${(-p*6).toFixed(2)}%)`});
+  tick=false;
+};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+onScroll();
+
+// Carrusel
+const rail=$('#rail');
+const step=dir=>{const f=rail.querySelector('figure');rail.scrollBy({left:dir*(f.offsetWidth+16),behavior:'smooth'})};
+$('#prev').addEventListener('click',()=>step(-1));
+$('#next').addEventListener('click',()=>step(1));
+rail.tabIndex=0;
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+// Contadores
+const cnt=document.querySelectorAll('[data-n]');
+const runCount=el=>{const n=+el.dataset.n,t0=performance.now(),d=1600;const f=t=>{const p=Math.min(1,(t-t0)/d);el.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(f)};el.textContent='0';requestAnimationFrame(f)};
+if('IntersectionObserver' in window&&!reduce){const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){runCount(e.target);co.unobserve(e.target)}}),{threshold:.6});cnt.forEach(c=>co.observe(c))}
+
+// Polvo dorado
+const dust=cv=>{
+  const ctx=cv.getContext('2d');let W,H,P=[],on=false,raf;
+  const size=()=>{const r=cv.getBoundingClientRect(),dp=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*dp;cv.height=H*dp;ctx.setTransform(dp,0,0,dp,0,0);
+    const n=Math.round(Math.min(90,W*H/14000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.4,v:Math.random()*.25+.08,a:Math.random()*Math.PI*2,s:Math.random()*.02+.006}))};
+  const draw=()=>{ctx.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;p.x+=Math.sin(p.a)*.15;p.a+=p.s;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}
+    const o=.25+.55*(.5+.5*Math.sin(p.a*3));ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fillStyle=`rgba(222,196,140,${o.toFixed(2)})`;ctx.fill()}
+    if(on)raf=requestAnimationFrame(draw)};
+  size();new ResizeObserver(size).observe(cv);
+  new IntersectionObserver(es=>{on=es[0].isIntersecting;cancelAnimationFrame(raf);if(on)draw()}).observe(cv);
+};
+if(!reduce)['dust1','dust2'].forEach(id=>{const c=document.getElementById(id);if(c)dust(c)});
+
+// Portada que se aleja al bajar
+const hg=$('.hero .g');
+addEventListener('scroll',()=>{if(reduce||scrollY>innerHeight)return;const p=scrollY/innerHeight;hg.style.transform=`translateY(${p*60}px)`;hg.style.opacity=String(1-p*.7)},{passive:true});
+
+// Tarjetas que se inclinan
+document.querySelectorAll('.card').forEach(c=>{
+  c.addEventListener('pointermove',e=>{if(reduce||e.pointerType!=='mouse')return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*8}deg) rotateX(${-y*8}deg)`});
+  c.addEventListener('pointerleave',()=>{c.style.transform=''});
+});
+
+// Galería automática
+let auto=null;const startAuto=()=>{if(reduce)return;stopAuto();auto=setInterval(()=>{if(rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-8)rail.scrollTo({left:0,behavior:'smooth'});else step(1)},3600)};
+const stopAuto=()=>{if(auto)clearInterval(auto);auto=null};
+['pointerenter','focusin','touchstart'].forEach(ev=>rail.addEventListener(ev,stopAuto,{passive:true}));
+['pointerleave','focusout'].forEach(ev=>rail.addEventListener(ev,startAuto));
+startAuto();
+
+}
+</script>
+</body>
+</html>
